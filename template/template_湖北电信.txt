@@ -73,6 +73,11 @@ CHC影迷电影,http://ipipip/rtp/239.69.1.241:11088
 湖南卫视4K,http://ipipip/rtp/239.69.1.13:9718
 湖南卫视4K,http://ipipip/rtp/239.69.1.27:9802
 湖南卫视4K,http://ipipip/rtp/239.69.2.34:11358
+贵州卫视4K,http://ipipip/rtp/239.69.2.60:11514
+辽宁卫视4K,http://ipipip/rtp/239.69.2.61:11520
+重庆卫视4K,http://ipipip/rtp/239.69.2.62:11526
+江西卫视4K,http://ipipip/rtp/239.69.2.63:11532
+天津卫视4K,http://ipipip/rtp/239.69.2.64:11538
 三沙卫视,http://ipipip/rtp/239.69.1.171:10662
 东南卫视,http://ipipip/rtp/239.69.1.108:10286
 厦门卫视,http://ipipip/rtp/239.69.1.127:10400

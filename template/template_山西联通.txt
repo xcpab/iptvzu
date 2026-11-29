@@ -76,6 +76,11 @@ CCTV4K,http://ipipip/rtp/226.0.2.142:9168
 东方卫视4K,http://ipipip/rtp/226.0.2.124:8284
 浙江卫视4K,http://ipipip/rtp/226.0.2.114:8276
 湖南卫视4K,http://ipipip/rtp/226.0.2.101:8268
+贵州卫视4K,http://ipipip/rtp/226.0.2.215:9632
+辽宁卫视4K,http://ipipip/rtp/226.0.2.193:9456
+重庆卫视4K,http://ipipip/rtp/226.0.2.126:8920
+江西卫视4K,http://ipipip/rtp/226.0.2.125:8912
+天津卫视4K,http://ipipip/rtp/226.0.2.72:8488
 东南卫视,http://ipipip/rtp/226.0.2.188:9416
 东南卫视,http://ipipip/rtp/226.0.2.40:8232
 东方卫视,http://ipipip/rtp/226.0.2.175:9312

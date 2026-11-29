@@ -58,15 +58,21 @@ CCTV-15 音乐,http://ipipip/udp/239.0.1.75:8052
 CCTV-16 奥林匹克,http://ipipip/udp/239.0.1.183:2000
 CCTV-17 农业农村,http://ipipip/udp/239.0.1.192:9264
 CCTV高尔夫网球,http://ipipip/udp/239.0.10.229:5229
-东方卫视4K,http://ipipip/udp/239.0.1.168:3006
-四川卫视4K,http://ipipip/udp/239.0.1.166:3005
-山东卫视4K,http://ipipip/udp/239.0.1.166:3005
 广东卫视4K,http://ipipip/udp/239.0.1.157:5154
 广东卫视4K,http://ipipip/udp/239.0.1.156:5213
+深圳卫视4K,http://ipipip/udp/239.0.1.159:2000
+深圳卫视4K,http://ipipip/rtp/239.0.1.184:2000
+四川卫视4K,http://ipipip/udp/239.0.1.163:3001
+湖南卫视4K,http://ipipip/udp/239.0.1.164:3002
 江苏卫视4K,http://ipipip/udp/239.0.1.165:3003
 浙江卫视4K,http://ipipip/udp/239.0.1.166:3004
-深圳卫视4K,http://ipipip/udp/239.0.1.159:2000
-湖南卫视4K,http://ipipip/udp/239.0.1.164:3002
+山东卫视4K,http://ipipip/udp/239.0.1.167:3005
+东方卫视4K,http://ipipip/udp/239.0.1.168:3006
+贵州卫视4K,http://ipipip/rtp/239.0.1.185:3007
+辽宁卫视4K,http://ipipip/rtp/239.0.1.186:3008
+重庆卫视4K,http://ipipip/rtp/239.0.1.187:3009
+江西卫视4K,http://ipipip/rtp/239.0.1.188:3010
+天津卫视4K,http://ipipip/rtp/239.0.1.189:3011
 精选4K,http://ipipip/udp/239.0.1.153:5207
 CETV1,http://ipipip/udp/239.0.1.240:4120
 CETV1,http://ipipip/udp/239.0.1.43:4120
