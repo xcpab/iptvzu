@@ -19,8 +19,8 @@ CCTV-14 少儿,http://ipipip/rtp/239.16.10.112:2000$1080p
 CCTV-15 音乐,http://ipipip/rtp/239.16.10.113:2000$1080p
 CCTV-16 奥林匹克,http://ipipip/rtp/239.16.10.69:2000
 CCTV-17 农业农村,http://ipipip/rtp/239.16.10.129:2000$1080p
-CCTV2,http://ipipip/rtp/239.16.10.99:2000$576p
 CETV1,http://ipipip/rtp/239.16.10.12:2000$1080p
+CETV2,http://ipipip/rtp/239.16.10.99:2000$576p
 CETV4,http://ipipip/rtp/239.16.10.100:2000$1080p
 CGTN,http://ipipip/rtp/239.16.10.175:2000$1080p
 中央新影-发现之旅,http://ipipip/rtp/239.16.10.238:2000$576p
