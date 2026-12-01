@@ -51,7 +51,7 @@ CCTV-1 综合,http://ipipip/udp/239.81.0.102:4056$1080p
 CCTV-1 综合,http://ipipip/udp/239.81.0.13:4056$576p
 CCTV-2 财经,http://ipipip/udp/239.81.0.115:4056$1080p
 CCTV-2 财经,http://ipipip/udp/239.81.0.14:4056$576p
-CCTV-3综艺,http://ipipip/udp/239.81.0.231:4056$1080p
+CCTV-3 综艺,http://ipipip/udp/239.81.0.231:4056$1080p
 CCTV-4 中文国际,http://ipipip/udp/239.81.0.96:4056$1080p
 CCTV-4 中文国际,http://ipipip/udp/239.81.0.16:4056$576p
 CCTV-5 体育,http://ipipip/udp/239.81.0.232:4056$1080p
@@ -72,12 +72,12 @@ CCTV-13 新闻,http://ipipip/udp/239.81.0.206:4056$1080p
 CCTV-13 新闻,http://ipipip/udp/239.81.0.26:4056$576p
 CCTV-14 少儿,http://ipipip/udp/239.81.0.120:4056$1080p
 CCTV-14 少儿,http://ipipip/udp/239.81.0.25:4056$576p
-CCTV-15音乐,http://ipipip/udp/239.81.0.230:4056$1080p
+CCTV-15 音乐,http://ipipip/udp/239.81.0.230:4056$1080p
 CCTV-15 音乐,http://ipipip/udp/239.81.0.27:4056$576p
 CCTV-16 奥林匹克,http://ipipip/udp/239.81.0.142:4056$1080p
 CCTV-16 奥林匹克,http://ipipip/udp/239.81.0.144:4056
-CCTV-17农业农村,http://ipipip/udp/239.81.0.228:4056$1080p
-CCTV-17农业农村,http://ipipip/udp/239.81.0.227:4056$576p
+CCTV-17 农业农村,http://ipipip/udp/239.81.0.228:4056$1080p
+CCTV-17 农业农村,http://ipipip/udp/239.81.0.227:4056$576p
 CGTN,http://ipipip/udp/239.81.0.28:4056$576p
 CCTV4K,http://ipipip/udp/239.81.0.196:4056$2160p
 CETV1,http://ipipip/udp/239.81.0.92:4056$1080p
@@ -204,7 +204,7 @@ CCTV-14 少儿,http://ipipip/udp/239.81.1.15:4056$1080p
 CCTV-15 音乐,http://ipipip/udp/239.81.1.16:4056$1080p
 CCTV-16 奥林匹克,http://ipipip/udp/239.81.1.17:4056$1080p
 CCTV-5+ 体育赛事,http://ipipip/udp/239.81.1.18:4056$1080p
-CCTV-17农业农村,http://ipipip/udp/239.81.1.19:4056
+CCTV-17 农业农村,http://ipipip/udp/239.81.1.19:4056
 CGTN,http://ipipip/udp/239.81.1.20:4056$576p
 广东卫视,http://ipipip/udp/239.81.1.21:4056$1080p
 湖南卫视,http://ipipip/udp/239.81.1.22:4056$1080p
@@ -251,7 +251,7 @@ BRTV卡酷少儿,http://ipipip/udp/239.81.1.64:4056$1080p
 嘉佳卡通,http://ipipip/udp/239.81.1.68:4056$576p
 家庭理财,http://ipipip/udp/239.81.1.71:4056$576p
 三沙卫视,http://ipipip/udp/239.81.1.79:4056$1080p
-CCTV-16奥林匹克,http://ipipip/udp/239.81.1.80:4056$2160p
+CCTV-16 奥林匹克,http://ipipip/udp/239.81.1.80:4056$2160p
 金鹰纪实,http://ipipip/udp/239.81.1.81:4056$1080p
 动漫秀场,http://ipipip/udp/239.81.1.82:4056$1080p
 游戏风云,http://ipipip/udp/239.81.1.83:4056$1080p
