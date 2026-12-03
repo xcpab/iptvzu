@@ -20,6 +20,7 @@ CCTV-13 新闻,http://ipipip/rtp/224.30.30.47:8066
 CCTV-14 少儿,http://ipipip/rtp/224.30.30.19:8038
 CCTV-15 音乐,http://ipipip/rtp/224.30.30.46:8065
 CCTV-16 奥林匹克,http://ipipip/rtp/224.30.30.207:8226
+CCTV-16 奥林匹克,http://ipipip/rtp/224.30.30.243:8262
 CCTV-17 农业农村,http://ipipip/rtp/224.30.30.148:8167
 CCTV-17 农业农村,http://ipipip/rtp/224.30.30.211:8230
 CCTV4K,http://ipipip/rtp/224.30.30.142:8161
@@ -50,6 +51,20 @@ CETV4,http://ipipip/rtp/224.30.30.41:8060
 中央新影-老故事,http://ipipip/rtp/224.30.30.72:8091
 中央新影-中学生,http://ipipip/rtp/224.30.30.56:8075
 中央新影-中学生,http://ipipip/rtp/224.30.30.194:8213
+东方卫视4K,http://ipipip/rtp/224.30.30.238:8257
+浙江卫视4K,http://ipipip/rtp/224.30.30.239:8258
+湖南卫视4K,http://ipipip/rtp/224.30.30.240:8259
+江苏卫视4K,http://ipipip/rtp/224.30.30.241:8260
+山东卫视4K,http://ipipip/rtp/224.30.30.242:8261
+北京卫视4K,http://ipipip/rtp/224.30.30.146:8165
+广东卫视4K,http://ipipip/rtp/224.30.30.178:8197
+深圳卫视4K,http://ipipip/rtp/224.30.30.179:8198
+四川卫视4K,http://ipipip/rtp/224.30.30.155:8174
+辽宁卫视4K,http://ipipip/rtp/224.30.30.244:8263
+重庆卫视4K,http://ipipip/rtp/224.30.30.159:8178
+江西卫视4K,http://ipipip/rtp/224.30.30.160:8179
+天津卫视4K,http://ipipip/rtp/224.30.30.161:8180
+贵州卫视4K,http://ipipip/rtp/224.30.30.167:8186
 卫视,#genre#
 安徽卫视,http://ipipip/rtp/224.30.30.16:8035
 北京卫视,http://ipipip/rtp/224.30.30.9:8028
@@ -121,6 +136,7 @@ CETV4,http://ipipip/rtp/224.30.30.41:8060
 盐湖频道,http://ipipip/rtp/224.30.30.225:8244
 左权综合,http://ipipip/rtp/224.30.30.144:8163
 BRTV卡酷少儿,http://ipipip/rtp/224.30.30.61:8080
+BRTV纪实科教,http://ipipip/rtp/224.30.30.8:8027
 东方财经,http://ipipip/rtp/224.30.30.106:8125
 哈哈炫动,http://ipipip/rtp/224.30.30.44:8063
 纪实人文,http://ipipip/rtp/224.30.30.30:8049
@@ -133,7 +149,7 @@ BRTV卡酷少儿,http://ipipip/rtp/224.30.30.61:8080
 财富天下,http://ipipip/rtp/224.30.30.69:8088
 环球旅游,http://ipipip/rtp/224.30.30.132:8151
 环球奇观,http://ipipip/rtp/224.30.30.131:8150
-国学频道[1024X576],http://ipipip/rtp/224.30.30.57:8076
+国学频道,http://ipipip/rtp/224.30.30.57:8076
 家庭理财,http://ipipip/rtp/224.30.30.127:8146
 家有购物,http://ipipip/rtp/224.30.30.213:8232
 睛彩广场舞,http://ipipip/rtp/224.30.30.236:8255
