@@ -1,8 +1,7 @@
 114.232.2.177:4022
 121.237.245.192:8888
-121.237.245.5:8888
+121.237.245.211:8888
 202.8090pc.cn:58888
-49.71.188.2:4022
 58.212.158.88:4022
 980413.xyz:6000
 aes.jwjh.org:4022
@@ -22,10 +21,10 @@ mail.ck.wiki:4022
 nas.linktou.top:6001
 njbobo.com:4022
 njbobo.mycloudnas.com:4022
+qh.diaglepm.cn:8333
 speed.hjteam.cn:4022
 st.dhdasheng.cn:8188
 tlntbgs.synology.me:8889
-vs.heylc.com:4022
 www.922928.de:5888
 www.frankgb.cn:4022
 www.huijie5421.cn:8800

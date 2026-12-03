@@ -1,8 +1,8 @@
 111.193.236.179:8888
-111.196.134.194:20000
 114.243.101.233:8888
 114.246.182.150:8888
 221.220.132.15:8012
+223.72.107.131:9999
 6.triq.cc:8012
 a.xiongnas.top:8888
 b.xiongnas.top:8888
@@ -28,3 +28,4 @@ www.ljun.cc:4022
 www.ogrehq.com:20146
 www.photoby.us:28012
 www.xiongnas.top:8888
+xiaomayi.ddns.net:5588

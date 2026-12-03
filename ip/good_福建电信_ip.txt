@@ -1,10 +1,4 @@
 124.72.60.85:18888
-218.5.57.192:18888
-218.5.57.56:18888
-59.57.163.9:18888
-e1.woc.iiiya.cn:18888
-e3.woc.iiiya.cn:18888
 nas01.misaka.show:5000
 remote.jackye.site:8000
-woc.iiiya.cn:18888
 www.ct123.online:8188
