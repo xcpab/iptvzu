@@ -3,3 +3,4 @@
 ai.xiaoshudiao.top:10086
 gq.scvip.net.cn:8300
 playerbfq.shangea.top:40064
+wp.shangea.top:40065

@@ -1,7 +1,8 @@
-114.232.2.177:4022
 121.237.245.192:8888
 121.237.245.211:8888
+121.237.245.5:8888
 202.8090pc.cn:58888
+49.71.188.2:4022
 58.212.158.88:4022
 980413.xyz:6000
 aes.jwjh.org:4022
@@ -32,7 +33,6 @@ www.jstxsheng.com:28088
 www.lsk0131.cn:4022
 www.nteea.online:8848
 www.yzddy.top:8800
-xpshat.i234.me:8188
 xuekuan.site:8088
 xurishangcheng.top:10888
 yang.guoping.love:4022

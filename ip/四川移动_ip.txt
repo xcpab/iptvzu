@@ -8,8 +8,8 @@ gq.scvip.net.cn:8300
 nas.201606.xyz:4022
 playerbfq.shangea.top:40064
 wkt.sccckj.cn:8899
+wp.shangea.top:40065
 wsu.sccckj.cn:8899
 www.cckj.pw:8899
 www.sccckj.cn:8899
 ydzx.youzonggan.xyz:4500
-wp.shangea.top:40065
