@@ -74,6 +74,9 @@ CHC动作电影,http://ipipip/rtp/228.1.1.238:7000
 浙江卫视4K,http://ipipip/rtp/228.1.1.45:3004
 贵州卫视4K,http://ipipip/rtp/228.1.1.74:3008
 辽宁卫视4K,http://ipipip/rtp/228.1.1.75.3008
+重庆卫视4K,http://ipipip/rtp/228.1.1.76:3010
+江西卫视4K,http://ipipip/rtp/228.1.1.78:3010
+天津卫视4K,http://ipipip/rtp/228.1.1.79:3012
 三沙卫视,http://ipipip/rtp/228.1.1.186:4120
 东南卫视,http://ipipip/rtp/228.1.1.185:8148
 东方卫视,http://ipipip/rtp/228.1.1.39:8032

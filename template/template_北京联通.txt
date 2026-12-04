@@ -51,7 +51,6 @@ CCTV4K,http://ipipip/rtp/239.3.1.245:2000
 重庆卫视4K,http://ipipip/rtp/239.3.1.177:3009
 江西卫视4K,http://ipipip/rtp/239.3.1.176:3010
 天津卫视4K,http://ipipip/rtp/239.3.1.178:3011
-天津卫视4K,http://ipipip/rtp/239.3.1.178:3011
 贵州卫视4K,http://ipipip/rtp/239.2.1.170:8000
 辽宁卫视4K,http://ipipip/rtp/239.2.1.171:8000
 重庆卫视4K,http://ipipip/rtp/239.2.1.177:8000
