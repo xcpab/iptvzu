@@ -18,6 +18,7 @@ CCTV-14 少儿,http://ipipip/rtp/239.3.1.65:8132
 CCTV-15 音乐,http://ipipip/rtp/239.3.1.153:8136
 CCTV-16 奥林匹克,http://ipipip/rtp/239.3.1.183:8001
 CCTV-16 奥林匹克,http://ipipip/rtp/239.3.1.184:8001
+CCTV-16 奥林匹克,http://ipipip/rtp/239.3.1.206:8001
 CCTV-16 奥林匹克,http://ipipip/rtp/239.3.1.245:2000
 CCTV-17 农业农村,http://ipipip/rtp/239.3.1.151:8144
 CETV1,http://ipipip/rtp/239.3.1.57:8152
@@ -32,18 +33,30 @@ CGTN西语,http://ipipip/rtp/239.3.1.217:4220
 CGTN阿语,http://ipipip/rtp/239.3.1.219:4220
 中国交通,http://ipipip/rtp/239.3.1.188:8001
 CCTV4K,http://ipipip/rtp/239.3.1.245:2000
-东方卫视4K,http://ipipip/rtp/239.3.1.119:3006
 北京卫视4K,http://ipipip/rtp/239.3.1.139:8001
 北京卫视4K,http://ipipip/rtp/239.3.1.22:8001
+北京卫视4K,http://ipipip/rtp/239.3.1.118:8001
 四川卫视4K,http://ipipip/rtp/239.3.1.131:3001
-山东卫视4K,http://ipipip/rtp/239.3.1.144:3005
-广东卫视4K,http://ipipip/rtp/239.3.1.203:2000
+湖南卫视4K,http://ipipip/rtp/239.3.1.112:3002
 江苏卫视4K,http://ipipip/rtp/239.3.1.113:3003
 浙江卫视4K,http://ipipip/rtp/239.3.1.114:3004
-深圳卫视4K,http://ipipip/rtp/239.3.1.202:2000
-湖南卫视4K,http://ipipip/rtp/239.3.1.112:3002
-深圳卫视4K,http://ipipip/rtp/rtp/239.3.1.28:2000
+山东卫视4K,http://ipipip/rtp/239.3.1.144:3005
+东方卫视4K,http://ipipip/rtp/239.3.1.119:3006
+广东卫视4K,http://ipipip/rtp/239.3.1.203:2000
 广东卫视4K,http://ipipip/rtp/rtp/239.3.1.27:2000
+深圳卫视4K,http://ipipip/rtp/rtp/239.3.1.28:2000
+深圳卫视4K,http://ipipip/rtp/239.3.1.202:2000
+贵州卫视4K,http://ipipip/rtp/239.3.1.170:3007
+辽宁卫视4K,http://ipipip/rtp/239.3.1.171:3008
+重庆卫视4K,http://ipipip/rtp/239.3.1.177:3009
+江西卫视4K,http://ipipip/rtp/239.3.1.176:3010
+天津卫视4K,http://ipipip/rtp/239.3.1.178:3011
+天津卫视4K,http://ipipip/rtp/239.3.1.178:3011
+贵州卫视4K,http://ipipip/rtp/239.2.1.170:8000
+辽宁卫视4K,http://ipipip/rtp/239.2.1.171:8000
+重庆卫视4K,http://ipipip/rtp/239.2.1.177:8000
+江西卫视4K,http://ipipip/rtp/239.2.1.176:8000
+天津卫视4K,http://ipipip/rtp/239.2.1.178:8000
 华数4K,http://ipipip/rtp/239.3.1.236:2000
 北京IPTV4K超清,http://ipipip/rtp/239.3.1.249:8001
 北京淘BABY,http://ipipip/rtp/239.3.1.238:8001

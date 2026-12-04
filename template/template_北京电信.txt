@@ -92,6 +92,16 @@ CHC动作电影,http://ipipip/rtp/225.1.8.134:8002
 深圳卫视4K,http://ipipip/rtp/225.1.8.164:2000
 深圳卫视4K,http://ipipip/rtp/225.1.8.53:2000
 湖南卫视4K,http://ipipip/rtp/225.1.8.100:3002
+贵州卫视4K,http://ipipip/rtp/225.1.8.107:3007
+辽宁卫视4K,http://ipipip/rtp/225.1.8.113:3008
+重庆卫视4K,http://ipipip/rtp/225.1.8.114:3009
+江西卫视4K,http://ipipip/rtp/225.1.8.115:3010
+天津卫视4K,http://ipipip/rtp/225.1.8.117:3011
+贵州卫视4K,http://ipipip/rtp/225.1.1.105:3007
+辽宁卫视4K,http://ipipip/rtp/225.1.1.106:3008
+重庆卫视4K,http://ipipip/rtp/225.1.1.107:3009
+江西卫视4K,http://ipipip/rtp/225.1.1.108:3010
+天津卫视4K,http://ipipip/rtp/225.1.1.109:3011
 三沙卫视,http://ipipip/rtp/225.1.8.78:4120
 东南卫视,http://ipipip/rtp/225.1.8.79:8148
 东方卫视,http://ipipip/rtp/225.1.8.45:8032
