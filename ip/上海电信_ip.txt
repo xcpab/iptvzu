@@ -22,4 +22,7 @@ www.rogerxlj.top:9998
 www.rongrong.me:14022
 www.yanyan.ink:9988
 www.yyf1991.top:9999
+yyf1991.top:9999
 yyf1991.direct.quickconnect.to:9999
+autodiscover.wuyc.top:20009
+qts.wuyc.top:20009

@@ -8,3 +8,5 @@ dsm4.xlangnan.cn:8189
 emby.xlangnan.cn:10316
 emby.xlangnan.cn:8189
 prozyt.top:4022
+dsm.xlangnan.cn:10316
+www.fuyunxing.cn:12521

@@ -18,6 +18,7 @@ mx10.kqysw.com:4000
 nas.lyfkai.cn:19999
 note.kqysw.com:4000
 padwdn.kqysw.com:4000
+ikuai.hanxiaowang.win:3344
 paul.paulli.fun:8188
 ping.kqysw.com:4000
 poczta.kqysw.com:4000
