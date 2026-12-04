@@ -5,6 +5,7 @@
 17782331118.top:8188
 emby.scanflove.com:7788
 home.scanflove.com:7788
+hook.msen.site:8000
 www.745612.xyz:7788
 www.msen.site:8000
 www.wpfhome.cn:5555
