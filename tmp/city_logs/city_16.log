@@ -2,60 +2,60 @@
 从 'ip/北京联通_ip.txt' 读取 IP 并添加到检测列表
 开始连通性检测（并发 50）...
 连接成功 42 个,开始测速（并发 5）······
-[测速] 6.triq.cc:8012  ->  871.77 k
-[测速] 221.220.132.15:8012  ->  964.54 k
-[测速] 111.196.134.194:20000  ->  683.46 k
-[测速] 114.246.182.150:8888  ->  744.26 k
-[测速] 223.72.107.131:9999  ->  913.90 k
-[测速] 114.243.101.233:8888  ->  141.55 k
-[测速] fnos.cgproxy.cn:4022  ->  0.00 B
-[测速] guoxue7.xicp.net:57022  ->  0.00 B
+[测速] 221.220.132.15:8012  ->  0.00 B
+[测速] 114.246.182.150:8888  ->  941.12 k
+[测速] 6.triq.cc:8012  ->  956.16 k
+[测速] 111.196.134.194:20000  ->  621.51 k
+[测速] 114.243.101.233:8888  ->  293.85 k
+[测速] 223.72.107.131:9999  ->  945.82 k
+[测速] bigy.timwin.top:5400  ->  341.91 k
+[测速] guoxue7.xicp.net:57022  ->  14.30 k
 [测速] happylive.asuscomm.com:8888  ->  0.00 B
-[测速] bigy.timwin.top:5400  ->  181.35 k
-[测速] bj.ljun.me:4022  ->  931.88 k
-[测速] es.ljun.me:4022  ->  939.76 k
-[测速] guoxue7.3322.org:57022  ->  948.31 k
-[测速] home.chenjl.com:5000  ->  781.62 k
-[测速] home.chenjl.com:9999  ->  832.30 k
-[测速] joyznm.i234.me:20000  ->  938.83 k
-[测速] home.zgnc.fun:8823  ->  964.11 k
-[测速] home.zgnc.fun:8822  ->  1.03 M
-[测速] n2.192372.xyz:8888  ->  244.58 k
-[测速] naslmd2.mycloudnas.com:4022  ->  490.07 k
-[测速] naslmd2.myqnapcloud.com:4022  ->  416.63 k
-[测速] oray.com.ogrehq.com:20146  ->  876.30 k
-[测速] openwrt2.jianxiao.net:2321  ->  864.06 k
-[测速] qqdwtypm.f3322.org:64022  ->  936.55 k
-[测速] rt.096096.xyz:61612  ->  901.58 k
+[测速] es.ljun.me:4022  ->  959.58 k
+[测速] bj.ljun.me:4022  ->  956.43 k
+[测速] fnos.cgproxy.cn:4022  ->  922.88 k
+[测速] guoxue7.3322.org:57022  ->  952.70 k
+[测速] home.chenjl.com:5000  ->  957.04 k
+[测速] home.chenjl.com:9999  ->  952.86 k
+[测速] home.zgnc.fun:8822  ->  1.34 M
+[测速] joyznm.i234.me:20000  ->  957.83 k
+[测速] home.zgnc.fun:8823  ->  1.61 M
+[测速] n2.192372.xyz:8888  ->  240.56 k
+[测速] naslmd2.mycloudnas.com:4022  ->  635.34 k
+[测速] naslmd2.myqnapcloud.com:4022  ->  959.77 k
+[测速] oray.com.ogrehq.com:20146  ->  944.61 k
+[测速] openwrt2.jianxiao.net:2321  ->  925.77 k
+[测速] qqdwtypm.f3322.org:64022  ->  946.18 k
+[测速] rt.096096.xyz:61612  ->  925.05 k
 [测速] thomastian.duckdns.org:8012  ->  0.00 B
-[测速] so.al.coaens.com:4000  ->  746.45 k
-[测速] sphinger.f3322.net:11012  ->  891.06 k
-[测速] triq.cc:8012  ->  869.09 k
-[测速] superpostmail.3322.org:1193  ->  810.69 k
-[测速] vpn.5kong.work:18888  ->  900.30 k
-[测速] wuyanjiang.cn:8012  ->  964.71 k
-[测速] www.49156116.xyz:23234  ->  418.14 k
-[测速] www.irisxxd.cn:8000  ->  943.39 k
-[测速] www.jianxiao.net:2321  ->  759.63 k
-[测速] www.irisxxd.cn:8888  ->  932.78 k
-[测速] www.jianxiao.net:2322  ->  772.12 k
-[测速] www.lichuncat.cn:4022  ->  740.98 k
+[测速] so.al.coaens.com:4000  ->  944.69 k
+[测速] sphinger.f3322.net:11012  ->  958.03 k
+[测速] triq.cc:8012  ->  957.63 k
+[测速] superpostmail.3322.org:1193  ->  951.13 k
+[测速] vpn.5kong.work:18888  ->  927.12 k
+[测速] wuyanjiang.cn:8012  ->  967.62 k
+[测速] www.49156116.xyz:23234  ->  949.50 k
+[测速] www.irisxxd.cn:8000  ->  959.16 k
+[测速] www.jianxiao.net:2321  ->  944.35 k
+[测速] www.irisxxd.cn:8888  ->  955.00 k
+[测速] www.jianxiao.net:2322  ->  94.85 k
+[测速] www.lichuncat.cn:4022  ->  952.79 k
 [测速] xiaomayi.ddns.net:5588  ->  0.00 B
-[测速] www.ljun.cc:4022  ->  903.68 k
-[测速] www.ogrehq.com:20146  ->  877.10 k
-[测速] www.photoby.us:28012  ->  934.18 k
+[测速] www.ljun.cc:4022  ->  954.83 k
+[测速] www.ogrehq.com:20146  ->  947.01 k
+[测速] www.photoby.us:28012  ->  951.06 k
 测速完成，共 42 条结果。
 测速结果排序
 ----- 测速排行（前10）-----
-home.zgnc.fun:8822     1.03 M
-wuyanjiang.cn:8012     964.71 k
-221.220.132.15:8012    964.54 k
-home.zgnc.fun:8823     964.11 k
-guoxue7.3322.org:57022 948.31 k
-www.irisxxd.cn:8000    943.39 k
-es.ljun.me:4022        939.76 k
-joyznm.i234.me:20000   938.83 k
-qqdwtypm.f3322.org:64022 936.55 k
-www.photoby.us:28012   934.18 k
+home.zgnc.fun:8823     1.61 M
+home.zgnc.fun:8822     1.34 M
+wuyanjiang.cn:8012     967.62 k
+naslmd2.myqnapcloud.com:4022 959.77 k
+es.ljun.me:4022        959.58 k
+www.irisxxd.cn:8000    959.16 k
+sphinger.f3322.net:11012 958.03 k
+joyznm.i234.me:20000   957.83 k
+triq.cc:8012           957.63 k
+home.chenjl.com:5000   957.04 k
 ---------------------------
 北京联通 测试完成，生成可用文件：'txt/北京联通.txt'

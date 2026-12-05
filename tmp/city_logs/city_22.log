@@ -2,32 +2,32 @@
 从 'ip/辽宁联通_ip.txt' 读取 IP 并添加到检测列表
 开始连通性检测（并发 50）...
 连接成功 14 个,开始测速（并发 5）······
-[测速] 101.wifi98.com:9005  ->  0.00 B
-[测速] 101.wifi98.com:9004  ->  0.00 B
-[测速] 101.wifi98.com:9006  ->  0.00 B
 [测速] 101.wifi98.com:9003  ->  0.00 B
-[测速] 101.wifi98.com:9001  ->  0.00 B
+[测速] 101.wifi98.com:9005  ->  0.00 B
 [测速] 101.wifi98.com:9002  ->  0.00 B
+[测速] 101.wifi98.com:9001  ->  0.00 B
+[测速] 101.wifi98.com:9004  ->  0.00 B
 [测速] bnas.ayemovie.top:5555  ->  0.00 B
-[测速] fb4wd00001.f3322.net:1111  ->  0.00 B
-[测速] 101.wifi98.com:9009  ->  0.00 B
-[测速] 101.wifi98.com:9007  ->  0.00 B
+[测速] 101.wifi98.com:9006  ->  0.00 B
 [测速] 101.wifi98.com:9008  ->  0.00 B
-[测速] www.subokai.top:4022  ->  701.02 k
-[测速] itv.ghwxhouse.com:8089  ->  899.52 k
-[测速] www.hywy.top:6639  ->  865.22 k
+[测速] 101.wifi98.com:9007  ->  0.00 B
+[测速] 101.wifi98.com:9009  ->  0.00 B
+[测速] www.subokai.top:4022  ->  347.10 k
+[测速] fb4wd00001.f3322.net:1111  ->  1022.36 k
+[测速] itv.ghwxhouse.com:8089  ->  1.00 M
+[测速] www.hywy.top:6639  ->  1.02 M
 测速完成，共 14 条结果。
 测速结果排序
 ----- 测速排行（前10）-----
-itv.ghwxhouse.com:8089 899.52 k
-www.hywy.top:6639      865.22 k
-www.subokai.top:4022   701.02 k
+www.hywy.top:6639      1.02 M
+itv.ghwxhouse.com:8089 1.00 M
+fb4wd00001.f3322.net:1111 1022.36 k
+www.subokai.top:4022   347.10 k
 101.wifi98.com:9001    0.00 B
 101.wifi98.com:9002    0.00 B
 101.wifi98.com:9003    0.00 B
 101.wifi98.com:9004    0.00 B
 101.wifi98.com:9005    0.00 B
 101.wifi98.com:9006    0.00 B
-101.wifi98.com:9007    0.00 B
 ---------------------------
 辽宁联通 测试完成，生成可用文件：'txt/辽宁联通.txt'
