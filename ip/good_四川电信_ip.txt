@@ -8,6 +8,7 @@
 b8d00a81bc0d.sn.mynetname.net:4000
 ddns.55682750.xyz:18888
 doosit.dscloud.me:888
+dyn.nowddns.com:7233
 gq.scvip.net.cn:8100
 nas.minmiu.cn:18888
 onlyoffice.yzs10000.com:17777
