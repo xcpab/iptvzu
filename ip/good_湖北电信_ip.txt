@@ -14,6 +14,7 @@ nas.lyfkai.cn:19999
 note.kqysw.com:4000
 padwdn.kqysw.com:4000
 paul.paulli.fun:8188
+ping.kqysw.com:4000
 poczta.kqysw.com:4000
 rd.88016877.xyz:999
 rg.kqysw.com:4000
