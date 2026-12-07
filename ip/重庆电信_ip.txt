@@ -11,3 +11,9 @@ www.745612.xyz:7788
 www.msen.site:8000
 www.wpfhome.cn:5555
 zj.zh.kg:4070
+j3455nas.scanflove.com:7788
+jsonformat.scanflove.com:7788
+www.www.jira.scanflove.com:7788
+www.home.scanflove.com:7788
+tz.scanflove.com:7788
+14.109.228.143:8181
