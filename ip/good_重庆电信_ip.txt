@@ -1,10 +1,16 @@
-106.80.124.223:7788
 106.80.125.50:7788
 106.80.125.57:7788
+125.80.94.176:8088
+14.109.228.10:8181
 dyzy.pub:8003
 emby.scanflove.com:7788
 home.scanflove.com:7788
 hook.msen.site:8000
+j3455nas.scanflove.com:7788
+jsonformat.scanflove.com:7788
+tz.scanflove.com:7788
 www.745612.xyz:7788
+www.home.scanflove.com:7788
 www.msen.site:8000
 www.wpfhome.cn:5555
+www.www.jira.scanflove.com:7788
