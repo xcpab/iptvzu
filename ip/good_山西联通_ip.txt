@@ -11,5 +11,4 @@
 a.zzhysx.com:9999
 flyriven.synology.me:8001
 fn.122020.xyz:4000
-home.yulei.online:9999
 shanxi.150728.xyz:8001
