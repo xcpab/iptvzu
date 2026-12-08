@@ -11,6 +11,7 @@
 东方卫视4K,http://ipipip/rtp/238.125.5.148:5140$2160p
 四川卫视4K,http://ipipip/rtp/238.125.5.149:5140$2160p
 北京卫视4K,http://ipipip/rtp/238.125.0.83:5140$2160p
+天津卫视4K,http://ipipip/rtp/238.125.5.50:5140$2160p
 CCTV-1 综合,http://ipipip/rtp/238.125.1.1:5140
 CCTV-1 综合,http://ipipip/rtp/238.125.1.56:5140$1080p
 CCTV-1 综合,http://ipipip/rtp/238.125.5.1:5140$1080p
@@ -53,6 +54,7 @@ CCTV-16 奥林匹克,http://ipipip/rtp/238.125.5.120:5140
 CCTV-16 奥林匹克,http://ipipip/rtp/238.125.5.34:5140$1080p
 CCTV-17 农业农村,http://ipipip/rtp/238.125.3.153:5140$1080p
 CCTV-17 农业农村,http://ipipip/rtp/238.125.5.74:5140$1080p
+CCTV4K,http://ipipip/rtp/238.125.5.101:5140
 CETV1,http://ipipip/rtp/238.125.0.35:5140$1080p
 CETV1,http://ipipip/rtp/238.125.4.35:5140$1080p
 CETV2,http://ipipip/rtp/238.125.2.234:5140$576p
@@ -384,6 +386,7 @@ CGTN西语,http://ipipip/rtp/238.125.6.4:5140$576p
 广东卫视,http://ipipip/rtp/238.125.1.12:5140$1080p
 广东卫视,http://ipipip/rtp/238.125.5.12:5140$1080p
 广西卫视,http://ipipip/rtp/238.125.2.218:5140$1080p
+广西卫视,http://ipipip/rtp/238.125.5.105:5140$1080p
 康巴卫视,http://ipipip/rtp/238.125.0.54:5140$576p
 江苏卫视,http://ipipip/rtp/238.125.1.6:5140$1080p
 江苏卫视,http://ipipip/rtp/238.125.5.6:5140$1080p
@@ -434,8 +437,10 @@ CGTN西语,http://ipipip/rtp/238.125.6.4:5140$576p
 多彩文体,http://ipipip/rtp/238.125.1.61:5140$1080p
 多彩文体,http://ipipip/rtp/238.125.2.159:5140
 多彩文体,http://ipipip/rtp/238.125.5.122:5140
+多彩文体,http://ipipip/rtp/238.125.5.140:5140
 多彩文体,http://ipipip/rtp/238.125.5.61:5140$1080p
 快乐垂钓,http://ipipip/rtp/238.125.2.236:5140$1080p
+快乐垂钓,http://ipipip/rtp/238.125.5.103:5140
 文物宝库,http://ipipip/rtp/238.125.2.219:5140$1080p
 生活时尚,http://ipipip/rtp/238.125.0.65:5140
 生活时尚,http://ipipip/rtp/238.125.4.65:5140
