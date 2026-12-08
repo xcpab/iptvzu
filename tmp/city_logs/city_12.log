@@ -1,66 +1,67 @@
 ======== 开始检索 广东电信 ========
 从 'ip/广东电信_ip.txt' 读取 IP 并添加到检测列表
 开始连通性检测（并发 50）...
-连接成功 47 个,开始测速（并发 5）······
-[测速] 121.10.7.16:4000  ->  912.09 k
-[测速] 113.78.253.195:4000  ->  949.64 k
-[测速] 119.136.115.80:8888  ->  821.40 k
-[测速] 0752.0752hd.xyz:6677  ->  1.11 M
-[测速] 14.157.24.38:2345  ->  1.12 M
-[测速] 14.221.177.117:4022  ->  1.10 M
+连接成功 48 个,开始测速（并发 5）······
+[测速] 125.89.163.44:8888  ->  0.00 B
+[测速] 119.136.115.80:8888  ->  1.07 M
+[测速] 121.10.7.16:4000  ->  979.09 k
+[测速] 14.157.24.38:2345  ->  1.14 M
+[测速] 0752.0752hd.xyz:6677  ->  1.06 M
+[测速] 14.19.159.83:8100  ->  871.08 k
+[测速] 183.16.200.23:55555  ->  1022.61 k
 [测速] 183.7.19.236:4000  ->  0.00 B
 [测速] 59.35.185.47:8188  ->  0.00 B
-[测速] 183.16.200.23:55555  ->  885.16 k
-[测速] 183.36.240.113:9901  ->  1008.51 k
-[测速] 408.135560.xyz:58888  ->  964.62 k
-[测速] 183.47.2.156:16883  ->  814.02 k
-[测速] bg7kxr.2288.org:4022  ->  708.42 k
+[测速] 183.36.240.113:9901  ->  1.14 M
+[测速] 408.135560.xyz:58888  ->  1.06 M
+[测速] 183.47.2.156:16883  ->  874.03 k
+[测速] 4v362i8924.zicp.fun:4788  ->  1.17 M
+[测速] 61.145.188.90:50055  ->  217.28 k
+[测速] flacape.asuscomm.com:15982  ->  188.00 B
+[测速] bg7kxr.2288.org:4022  ->  792.58 k
 [测速] hiliu.myds.me:18088  ->  0.00 B
-[测速] btjcicoder.19810416.xyz:55555  ->  835.15 k
-[测速] flacape.asuscomm.com:15982  ->  154.00 B
-[测速] demo.lbs.eeue.net:8888  ->  987.45 k
-[测速] greatty.com:59999  ->  1.08 M
-[测速] iptv.xxika.net:8188  ->  121.04 k
-[测速] home.szjim.top:4000  ->  381.51 k
-[测速] hongzhijiaoyu.net:8188  ->  1011.77 k
-[测速] hyde-ipv6.dynv6.net:8100  ->  1.02 M
-[测速] hydeqnapnas.mycloudnas.com:8100  ->  1.14 M
-[测速] lin-die.cn:4800  ->  0.00 B
-[测速] lxqnwpu.top:4023  ->  634.77 k
-[测速] lbyjlt.vv5678.cn:8880  ->  826.74 k
-[测速] line1.huase.ltd:8888  ->  865.43 k
-[测速] linlian123.top:4022  ->  665.34 k
-[测速] lsa.familyds.com:8188  ->  24.96 k
-[测速] lynick.synology.me:4022  ->  1008.61 k
-[测速] net.manyee.net:18888  ->  1.03 M
-[测速] rfx2025.shunderen.top:2345  ->  1.07 M
-[测速] sfyqvxiaoya.19810416.xyz:55555  ->  909.87 k
-[测速] t1.huase.ltd:8888  ->  1022.47 k
-[测速] taxz.com.cn:8304  ->  576.88 k
+[测速] hongzhijiaoyu.net:8188  ->  0.00 B
+[测速] btjcicoder.19810416.xyz:55555  ->  801.34 k
+[测速] demo.lbs.eeue.net:8888  ->  1.08 M
+[测速] greatty.com:59999  ->  1.24 M
+[测速] iptv.xxika.net:8188  ->  202.24 k
+[测速] home.szjim.top:4000  ->  434.42 k
+[测速] hyde-ipv6.dynv6.net:8100  ->  1.17 M
+[测速] hydeqnapnas.mycloudnas.com:8100  ->  1.24 M
+[测速] lbyjlt.vv5678.cn:8880  ->  1.02 M
+[测速] lin-die.cn:4800  ->  940.10 k
+[测速] line1.huase.ltd:8888  ->  1.05 M
+[测速] linlian123.top:4022  ->  740.61 k
+[测速] net.manyee.net:18888  ->  0.00 B
+[测速] lsa.familyds.com:8188  ->  185.63 k
+[测速] lxqnwpu.top:4023  ->  1.17 M
+[测速] lynick.synology.me:4022  ->  1.18 M
+[测速] rfx2025.shunderen.top:2345  ->  1.17 M
+[测速] tjzx.synology.me:8888  ->  0.00 B
+[测速] sfyqvxiaoya.19810416.xyz:55555  ->  989.45 k
+[测速] t1.huase.ltd:8888  ->  1.07 M
 [测速] wap.4pu.com:9988  ->  0.00 B
-[测速] taxz.i234.me:8304  ->  547.66 k
-[测速] tjzx.synology.me:8888  ->  799.22 k
-[测速] tyio.cc:8188  ->  833.32 k
-[测速] vpn.jk960.cn:8686  ->  755.81 k
-[测速] xhyx.gz.cn:1698  ->  56.00 B
-[测速] www.19810416.xyz:55555  ->  852.50 k
-[测速] www.3344.uk:8888  ->  1014.23 k
-[测速] www.hetvhk.top:41545  ->  1.81 M
-[测速] www.joybee848.cn:40122  ->  881.31 k
-[测速] www.yahao.host:4022  ->  945.98 k
-[测速] ymz.stkeyu.top:8303  ->  1.01 M
-测速完成，共 47 条结果。
+[测速] taxz.com.cn:8304  ->  635.84 k
+[测速] taxz.i234.me:8304  ->  662.08 k
+[测速] tyio.cc:8188  ->  466.78 k
+[测速] xhyx.gz.cn:1698  ->  42.00 B
+[测速] vpn.jk960.cn:8686  ->  908.44 k
+[测速] www.19810416.xyz:55555  ->  914.02 k
+[测速] www.hetvhk.top:41545  ->  2.13 M
+[测速] www.joybee848.cn:40122  ->  1.05 M
+[测速] www.yahao.host:4022  ->  1.13 M
+[测速] ymz.stkeyu.top:8303  ->  1.21 M
+测速完成，共 48 条结果。
 测速结果排序
 ----- 测速排行（前10）-----
-www.hetvhk.top:41545   1.81 M
-hydeqnapnas.mycloudnas.com:8100 1.14 M
-14.157.24.38:2345      1.12 M
-0752.0752hd.xyz:6677   1.11 M
-14.221.177.117:4022    1.10 M
-greatty.com:59999      1.08 M
-rfx2025.shunderen.top:2345 1.07 M
-net.manyee.net:18888   1.03 M
-hyde-ipv6.dynv6.net:8100 1.02 M
-ymz.stkeyu.top:8303    1.01 M
+www.hetvhk.top:41545   2.13 M
+greatty.com:59999      1.24 M
+hydeqnapnas.mycloudnas.com:8100 1.24 M
+ymz.stkeyu.top:8303    1.21 M
+lynick.synology.me:4022 1.18 M
+lxqnwpu.top:4023       1.17 M
+4v362i8924.zicp.fun:4788 1.17 M
+hyde-ipv6.dynv6.net:8100 1.17 M
+rfx2025.shunderen.top:2345 1.17 M
+183.36.240.113:9901    1.14 M
 ---------------------------
 广东电信 测试完成，生成可用文件：'txt/广东电信.txt'
