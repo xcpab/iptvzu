@@ -1,6 +1,6 @@
 111.196.134.194:20000
 114.243.101.233:8888
-221.220.132.15:8012
+223.72.107.131:9999
 6.triq.cc:8012
 bigy.timwin.top:5400
 bit.famcloud.top:9878
@@ -29,7 +29,6 @@ thomastian.duckdns.org:8012
 triq.cc:8012
 vpn.5kong.work:18888
 vpn.famcloud.top:9878
-wuyanjiang.cn:8012
 www.49156116.xyz:23234
 www.irisxxd.cn:8000
 www.irisxxd.cn:8888

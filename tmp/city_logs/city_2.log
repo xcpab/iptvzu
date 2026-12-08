@@ -1,17 +1,21 @@
 ======== 开始检索 浙江联通 ========
 从 'ip/浙江联通_ip.txt' 读取 IP 并添加到检测列表
 开始连通性检测（并发 50）...
-连接成功 4 个,开始测速（并发 5）······
-[测速] eversouthhangzhou.7766.org:8188  ->  1.03 M
-[测速] jellyfin.eversouthhangzhou.com.cn:8188  ->  813.41 k
-[测速] z2m.eversouthhangzhou.com.cn:8188  ->  799.82 k
-[测速] tt.lqddb.com:44022  ->  658.31 k
-测速完成，共 4 条结果。
+连接成功 6 个,开始测速（并发 5）······
+[测速] 27.11.53.178:8008  ->  0.00 B
+[测速] 27.11.57.44:8008  ->  0.00 B
+[测速] eversouthhangzhou.7766.org:8188  ->  5.17 k
+[测速] jellyfin.eversouthhangzhou.com.cn:8188  ->  986.64 k
+[测速] tt.lqddb.com:44022  ->  783.41 k
+[测速] z2m.eversouthhangzhou.com.cn:8188  ->  1002.02 k
+测速完成，共 6 条结果。
 测速结果排序
 ----- 测速排行（前10）-----
-eversouthhangzhou.7766.org:8188 1.03 M
-jellyfin.eversouthhangzhou.com.cn:8188 813.41 k
-z2m.eversouthhangzhou.com.cn:8188 799.82 k
-tt.lqddb.com:44022     658.31 k
+z2m.eversouthhangzhou.com.cn:8188 1002.02 k
+jellyfin.eversouthhangzhou.com.cn:8188 986.64 k
+tt.lqddb.com:44022     783.41 k
+eversouthhangzhou.7766.org:8188 5.17 k
+27.11.53.178:8008      0.00 B
+27.11.57.44:8008       0.00 B
 ---------------------------
 浙江联通 测试完成，生成可用文件：'txt/浙江联通.txt'

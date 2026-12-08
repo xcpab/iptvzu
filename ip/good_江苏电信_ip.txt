@@ -1,4 +1,6 @@
+114.232.2.177:4022
 121.237.245.192:8888
+121.237.245.211:8888
 121.237.245.5:8888
 202.8090pc.cn:58888
 58.212.158.88:4022
@@ -37,7 +39,6 @@ www.huijie5421.cn:8800
 www.jstxsheng.com:28088
 www.lsk0131.cn:4022
 www.lsk0131.cn:65432
-www.nteea.online:8848
 www.shpyc.top:8108
 www.yzddy.top:8800
 xuekuan.site:8088
