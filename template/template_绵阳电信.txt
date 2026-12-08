@@ -2,24 +2,38 @@ BRTV卡酷少儿,http://ipipip/rtp/239.93.5.82:8486
 BRTV纪实科教,http://ipipip/rtp/239.93.5.187:9994
 CCTV-1 综合,http://ipipip/rtp/239.93.5.133:9260
 CCTV-2 财经,http://ipipip/rtp/239.93.5.60:8354
+CCTV-2 财经,http://ipipip/rtp/239.93.4.34:7120
 CCTV-3 综艺,http://ipipip/rtp/239.93.5.141:9320
 CCTV-4 中文国际,http://ipipip/rtp/239.93.4.186:7728
+CCTV-4 中文国际,http://ipipip/rtp/239.93.4.73:7272
 CCTV-5 体育,http://ipipip/rtp/239.93.5.143:9332
+CCTV-5 体育,http://ipipip/rtp/239.93.4.35:7124
 CCTV-5+ 体育赛事,http://ipipip/rtp/239.93.5.78:8462
+CCTV-5+ 体育赛事,http://ipipip/rtp/239.93.4.45:7160
 CCTV-6 电影,http://ipipip/rtp/239.93.5.144:9338
+CCTV-6 电影,http://ipipip/rtp/239.93.4.36:7128
 CCTV-7 国防军事,http://ipipip/rtp/239.93.5.64:8378
 CCTV-8 电视剧,http://ipipip/rtp/239.93.5.145:9344
+CCTV-8 电视剧,http://ipipip/rtp/239.93.4.38:7136
 CCTV-9 纪录,http://ipipip/rtp/239.93.5.61:8360
+CCTV-9 纪录,http://ipipip/rtp/239.93.4.41:7144
 CCTV-10 科教,http://ipipip/rtp/239.93.5.65:8384
+CCTV-10 科教,http://ipipip/rtp/239.93.4.42:7148
 CCTV-11 戏曲,http://ipipip/rtp/239.93.5.129:7914
+CCTV-11 戏曲,http://ipipip/rtp/239.93.4.74:7276
+CCTV-12 社会与法,http://ipipip/rtp/239.93.4.43:7152
 CCTV-12 社会与法,http://ipipip/rtp/239.93.5.68:8402
 CCTV-13 新闻,http://ipipip/rtp/239.93.4.210:8278
+CCTV-13 新闻,http://ipipip/rtp/239.93.4.70:7260
 CCTV-14 少儿,http://ipipip/rtp/239.93.5.69:8408
+CCTV-14 少儿,http://ipipip/rtp/239.93.4.44:7156
 CCTV-15 音乐,http://ipipip/rtp/239.93.5.131:7918
+CCTV-15 音乐,http://ipipip/rtp/239.93.4.75:7280
 CCTV-16 奥林匹克,http://ipipip/rtp/239.93.5.206:8840
 CCTV-16 奥林匹克,http://ipipip/rtp/239.93.42.54:5140
 CCTV-17 农业农村,http://ipipip/rtp/239.93.5.154:7832
 CCTV4K,http://ipipip/rtp/239.93.4.16:7040
+CCTV4K,http://ipipip/rtp/239.93.5.88:9984
 CETV1,http://ipipip/rtp/239.93.5.8:7812
 CETV2,http://ipipip/rtp/239.93.4.191:7982
 CETV4,http://ipipip/rtp/239.93.5.128:7828
@@ -29,6 +43,7 @@ CGTN西语,http://ipipip/rtp/239.93.4.204:8832
 CHC动作电影,http://ipipip/rtp/239.93.5.224:8884
 CHC家庭影院,http://ipipip/rtp/239.93.5.220:8876
 CHC影迷电影,http://ipipip/rtp/239.93.5.222:8880
+
 东方卫视4K,http://ipipip/rtp/239.93.5.231:8046
 北京卫视4K,http://ipipip/rtp/239.93.5.111:8662
 山东卫视4K,http://ipipip/rtp/239.93.5.232:8052
@@ -39,35 +54,46 @@ CHC影迷电影,http://ipipip/rtp/239.93.5.222:8880
 湖南卫视4K,http://ipipip/rtp/239.93.5.17:7046
 四川卫视4K,http://ipipip/rtp/239.93.4.18:7048
 三沙卫视,http://ipipip/rtp/239.93.5.50:8294
+三沙卫视,http://ipipip/rtp/239.93.5.84:9988
 东南卫视,http://ipipip/rtp/239.93.4.89:7356
 东方卫视,http://ipipip/rtp/239.93.5.216:9768
+东方卫视,http://ipipip/rtp/239.93.4.59:7216
 云南卫视,http://ipipip/rtp/239.93.5.43:8252
 兵团卫视,http://ipipip/rtp/239.93.4.254:7796
 内蒙古卫视,http://ipipip/rtp/239.93.5.52:8306
 北京卫视,http://ipipip/rtp/239.93.5.137:9296
+北京卫视,http://ipipip/rtp/239.93.4.60:7220
 厦门卫视,http://ipipip/rtp/239.93.5.242:9924
+厦门卫视,http://ipipip/rtp/239.93.5.85:9986
 吉林卫视,http://ipipip/rtp/239.93.5.221:9798
 天津卫视,http://ipipip/rtp/239.93.5.125:8750
+天津卫视,http://ipipip/rtp/239.93.4.67:7248
 宁夏卫视,http://ipipip/rtp/239.93.5.152:9386
 安多卫视,http://ipipip/rtp/239.93.5.181:7756
 安徽卫视,http://ipipip/rtp/239.93.4.190:7974
 山东卫视,http://ipipip/rtp/239.93.5.126:8756
+山东卫视,http://ipipip/rtp/239.93.4.63:7232
 山东教育,http://ipipip/rtp/239.93.5.3:8828
 山西卫视,http://ipipip/rtp/239.93.5.36:8210
 广东卫视,http://ipipip/rtp/239.93.5.132:9254
+广东卫视,http://ipipip/rtp/239.93.4.69:7256
 广西卫视,http://ipipip/rtp/239.93.4.208:8266
 康巴卫视,http://ipipip/rtp/239.93.4.212:8344
 延边卫视,http://ipipip/rtp/239.93.5.156:9410
 新疆卫视,http://ipipip/rtp/239.93.5.53:8312
 江苏卫视,http://ipipip/rtp/239.93.5.194:9636
+江苏卫视,http://ipipip/rtp/239.93.4.47:7168
 江西卫视,http://ipipip/rtp/239.93.4.214:7748
 河北卫视,http://ipipip/rtp/239.93.4.180:7752
 河南卫视,http://ipipip/rtp/239.93.4.209:8270
 浙江卫视,http://ipipip/rtp/239.93.5.215:9762
 海南卫视,http://ipipip/rtp/239.93.5.227:9834
 深圳卫视,http://ipipip/rtp/239.93.5.139:9308
+深圳卫视,http://ipipip/rtp/239.93.4.61:7224
 湖北卫视,http://ipipip/rtp/239.93.5.127:8762
+湖北卫视,http://ipipip/rtp/239.93.4.68:7252
 湖南卫视,http://ipipip/rtp/239.93.5.193:9630
+湖南卫视,http://ipipip/rtp/239.93.4.46:7164
 甘肃卫视,http://ipipip/rtp/239.93.5.49:8288
 西藏卫视,http://ipipip/rtp/239.93.5.51:8300
 贵州卫视,http://ipipip/rtp/239.93.4.201:7744
@@ -77,21 +103,26 @@ CHC影迷电影,http://ipipip/rtp/239.93.5.222:8880
 陕西卫视,http://ipipip/rtp/239.93.5.185:9992
 青海卫视,http://ipipip/rtp/239.93.5.44:8258
 黑龙江卫视,http://ipipip/rtp/239.93.5.140:9314
+黑龙江卫视,http://ipipip/rtp/239.93.4.62:7228
 四川乡村,http://ipipip/rtp/239.93.5.104:8618
 四川乡村,http://ipipip/rtp/239.93.5.109:8648
 四川乡村,http://ipipip/rtp/239.93.5.97:7820
 四川卫视,http://ipipip/rtp/239.93.5.107:8636
+四川卫视,http://ipipip/rtp/rtp/239.93.4.65:7240
 四川妇儿,http://ipipip/rtp/239.93.4.87:7348
 四川峨眉电影,http://ipipip/rtp/239.93.5.116:8696
+四川峨眉电影,http://ipipip/rtp/239.93.4.72:7268
 四川影视文艺,http://ipipip/rtp/239.93.5.188:9600
 四川文旅体育,http://ipipip/rtp/239.93.5.41:8240
 四川文旅体育,http://ipipip/rtp/239.93.5.110:8654
 四川文旅体育,http://ipipip/rtp/239.93.5.178:9540
+四川文旅体育,http://ipipip/rtp/239.93.4.77:7288
 四川新闻,http://ipipip/rtp/239.93.4.179:7720
 四川新闻,http://ipipip/rtp/239.93.5.99:8588
 四川星空购物,http://ipipip/rtp/239.93.5.113:7824
 四川科教,http://ipipip/rtp/239.93.5.209:8274
 四川经济,http://ipipip/rtp/239.93.5.71:8420
+四川经济,http://ipipip/rtp/239.93.4.76:7284
 PANDA卡通,http://ipipip/rtp/239.93.5.130:8780
 东方财经,http://ipipip/rtp/239.93.5.223:9810
 中国交通,http://ipipip/rtp/239.93.4.174:7760
@@ -183,6 +214,7 @@ PANDA卡通,http://ipipip/rtp/239.93.5.130:8780
 都市剧场,http://ipipip/rtp/239.93.4.245:8788
 金色学堂,http://ipipip/rtp/239.93.5.11:8060
 金鹰卡通,http://ipipip/rtp/239.93.5.218:9780
+金鹰卡通,http://ipipip/rtp/239.93.4.66:7244
 金鹰纪实,http://ipipip/rtp/239.93.4.199:7740
 麻辣体育,http://ipipip/rtp/239.93.5.210:9732
 九画面,http://ipipip/rtp/239.93.4.164:7658
@@ -193,9 +225,10 @@ PANDA卡通,http://ipipip/rtp/239.93.5.130:8780
 九画面,http://ipipip/rtp/239.93.4.49:7176
 九画面,http://ipipip/rtp/239.93.4.50:7180
 九画面,http://ipipip/rtp/239.93.4.51:7184
-4K少儿,http://ipipip/rtp/239.93.5.18:7052
-4K纪实,http://ipipip/rtp/239.93.4.19:7054
-4K视界,http://ipipip/rtp/239.93.4.165:9978
+BESTV4K少儿,http://ipipip/rtp/239.93.5.18:7052
+BESTV4K纪实,http://ipipip/rtp/239.93.4.19:7054
+BESTV4K纪实,http://ipipip/rtp/239.93.4.80:7304
+BESTV4K视界,http://ipipip/rtp/239.93.4.165:9978
 BESTV,http://ipipip/rtp/239.93.5.138:9302
 BESTV,http://ipipip/rtp/239.93.5.142:9326
 BESTV,http://ipipip/rtp/239.93.5.147:9350
