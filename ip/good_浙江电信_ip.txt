@@ -1,7 +1,6 @@
 115.208.165.37:4000
 122.230.33.160:8888
 122.230.33.160:8889
-122.246.151.40:7777
 125.116.106.57:8022
 125.118.205.246:8888
 125.123.141.122:44022
@@ -42,3 +41,6 @@ yun.cnlvan.cn:8888
 yun.cnlvan.me:8888
 z2m.eversouthhangzhou.com.cn:8188
 zjhuct.icu:8889
+zjhuct.synology.me:8881
+zjhuct.synology.me:8888
+zjhuct.synology.me:8889

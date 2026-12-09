@@ -1,4 +1,5 @@
 111.196.134.194:20000
+223.72.107.131:9999
 6.triq.cc:8012
 bigy.timwin.top:5400
 bit.famcloud.top:9878
@@ -17,12 +18,12 @@ n2.192372.xyz:8888
 naslmd2.mycloudnas.com:4022
 naslmd2.myqnapcloud.com:4022
 openwrt2.jianxiao.net:2321
-oray.com.ogrehq.com:20146
 qqdwtypm.f3322.org:64022
 rt.096096.xyz:61612
 so.al.coaens.com:4000
 sphinger.f3322.net:11012
 superpostmail.3322.org:1193
+thomastian.duckdns.org:8012
 triq.cc:8012
 vpn.5kong.work:18888
 vpn.famcloud.top:9878
@@ -33,6 +34,5 @@ www.jianxiao.net:2321
 www.jianxiao.net:2322
 www.lichuncat.cn:4022
 www.ljun.cc:4022
-www.ogrehq.com:20146
 www.photoby.us:28012
 xiaomayi.ddns.net:5588

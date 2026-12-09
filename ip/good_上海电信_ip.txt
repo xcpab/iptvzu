@@ -1,4 +1,6 @@
+116.233.67.80:8899
 1266.kshome1266.top:8701
+180.165.12.7:9999
 204315.xyz:20204
 218.1.145.110:30100
 58.38.99.29:4002
@@ -15,7 +17,6 @@ qts.wuyc.top:20009
 rongrong.me:14022
 wsc2007123.myds.me:30100
 www.800128.xyz:62888
-www.rogerxlj.top:9998
 www.rongrong.me:14022
 www.yanyan.ink:9988
 www.yyf1991.top:9999
