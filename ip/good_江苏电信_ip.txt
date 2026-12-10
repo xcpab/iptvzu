@@ -15,6 +15,7 @@ h.vanshun.com:8802
 hjteam.cn:4022
 home.amucn.net:8800
 huijie5421.cn:8800
+j1900.silicaite.com:58888
 j1900.silicaite.top:58888
 jstxsheng.com:28088
 kd2.gcc125.top:6888

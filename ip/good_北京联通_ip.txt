@@ -8,6 +8,7 @@ es.ljun.me:4022
 fnos.cgproxy.cn:4022
 guoxue7.3322.org:57022
 guoxue7.xicp.net:57022
+happylive.asuscomm.com:8888
 home.chenjl.com:5000
 home.chenjl.com:9999
 home.zgnc.fun:8822

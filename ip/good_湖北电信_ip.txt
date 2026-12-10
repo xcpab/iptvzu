@@ -1,4 +1,5 @@
 171.83.46.66:4022
+222.90.103.82:51002
 alist.xicp.fun:52057
 buzzfeed.kqysw.com:4000
 email.kqysw.com:4000
@@ -28,7 +29,6 @@ www.ct123.online:8188
 www.gaochao.host:4022
 www.hiliu.myds.me:18088
 www.xk8.top:8001
-www.zyhfm.com:8088
 xiaodan.website:8888
 xk8.top:8001
 xs.6411692.xyz:999
