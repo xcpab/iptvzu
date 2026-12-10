@@ -2,34 +2,34 @@
 从 'ip/重庆电信_ip.txt' 读取 IP 并添加到检测列表
 开始连通性检测（并发 50）...
 连接成功 16 个,开始测速（并发 5）······
-[测速] 106.80.125.57:7788  ->  1.15 M
-[测速] 14.109.230.241:8181  ->  401.80 k
-[测速] 106.80.125.50:7788  ->  1.12 M
-[测速] 106.80.124.223:7788  ->  939.47 k
-[测速] dyzy.pub:8003  ->  3.20 k
-[测速] emby.scanflove.com:7788  ->  1.03 M
-[测速] home.scanflove.com:7788  ->  972.37 k
-[测速] hook.msen.site:8000  ->  395.37 k
-[测速] j3455nas.scanflove.com:7788  ->  1.01 M
-[测速] jsonformat.scanflove.com:7788  ->  989.69 k
-[测速] tz.scanflove.com:7788  ->  836.03 k
-[测速] www.745612.xyz:7788  ->  776.88 k
-[测速] www.home.scanflove.com:7788  ->  943.20 k
-[测速] www.msen.site:8000  ->  409.30 k
-[测速] www.wpfhome.cn:5555  ->  1.51 M
-[测速] www.www.jira.scanflove.com:7788  ->  867.79 k
+[测速] 106.80.125.50:7788  ->  1.13 M
+[测速] 106.80.124.223:7788  ->  1.31 M
+[测速] 106.80.125.57:7788  ->  1.52 M
+[测速] 14.109.230.241:8181  ->  405.36 k
+[测速] dyzy.pub:8003  ->  410.90 k
+[测速] emby.scanflove.com:7788  ->  1.10 M
+[测速] home.scanflove.com:7788  ->  1.33 M
+[测速] j3455nas.scanflove.com:7788  ->  1.24 M
+[测速] hook.msen.site:8000  ->  406.41 k
+[测速] jsonformat.scanflove.com:7788  ->  1.25 M
+[测速] tz.scanflove.com:7788  ->  1.19 M
+[测速] www.745612.xyz:7788  ->  1.22 M
+[测速] www.home.scanflove.com:7788  ->  1.21 M
+[测速] www.wpfhome.cn:5555  ->  1.56 M
+[测速] www.msen.site:8000  ->  409.96 k
+[测速] www.www.jira.scanflove.com:7788  ->  1.33 M
 测速完成，共 16 条结果。
 测速结果排序
 ----- 测速排行（前10）-----
-www.wpfhome.cn:5555    1.51 M
-106.80.125.57:7788     1.15 M
-106.80.125.50:7788     1.12 M
-emby.scanflove.com:7788 1.03 M
-j3455nas.scanflove.com:7788 1.01 M
-jsonformat.scanflove.com:7788 989.69 k
-home.scanflove.com:7788 972.37 k
-www.home.scanflove.com:7788 943.20 k
-106.80.124.223:7788    939.47 k
-www.www.jira.scanflove.com:7788 867.79 k
+www.wpfhome.cn:5555    1.56 M
+106.80.125.57:7788     1.52 M
+home.scanflove.com:7788 1.33 M
+www.www.jira.scanflove.com:7788 1.33 M
+106.80.124.223:7788    1.31 M
+jsonformat.scanflove.com:7788 1.25 M
+j3455nas.scanflove.com:7788 1.24 M
+www.745612.xyz:7788    1.22 M
+www.home.scanflove.com:7788 1.21 M
+tz.scanflove.com:7788  1.19 M
 ---------------------------
 重庆电信 测试完成，生成可用文件：'txt/重庆电信.txt'

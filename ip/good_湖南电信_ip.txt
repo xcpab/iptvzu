@@ -6,7 +6,6 @@
 220.169.100.41:10087
 hyxy26.top:5140
 landedong.weixiaofu.cn:10087
-sanrenxing.ddns.net:7878
 w.yao87.com:4022
 www.0000505.xyz:8888
 www.zlizi.cn:4023
