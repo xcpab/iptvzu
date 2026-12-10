@@ -15,7 +15,6 @@ h.vanshun.com:8802
 hjteam.cn:4022
 home.amucn.net:8800
 huijie5421.cn:8800
-j1900.silicaite.com:58888
 j1900.silicaite.top:58888
 jstxsheng.com:28088
 kd2.gcc125.top:6888
@@ -26,6 +25,7 @@ nas.linktou.top:6001
 njbobo.com:4022
 njbobo.mycloudnas.com:4022
 openwrt.shpyc.top:8108
+qh.diaglepm.cn:8333
 speed.hjteam.cn:4022
 st.dhdasheng.cn:8188
 tlntbgs.rdswkj.cn:8889

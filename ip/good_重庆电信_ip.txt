@@ -1,6 +1,5 @@
 106.80.124.223:7788
 106.80.125.57:7788
-14.109.228.143:8181
 dyzy.pub:8003
 emby.scanflove.com:7788
 home.scanflove.com:7788

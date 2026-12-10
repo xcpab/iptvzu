@@ -8,7 +8,6 @@ es.ljun.me:4022
 fnos.cgproxy.cn:4022
 guoxue7.3322.org:57022
 guoxue7.xicp.net:57022
-happylive.asuscomm.com:8888
 home.chenjl.com:5000
 home.chenjl.com:9999
 home.zgnc.fun:8822
@@ -20,7 +19,6 @@ naslmd2.myqnapcloud.com:4022
 openwrt2.jianxiao.net:2321
 qqdwtypm.f3322.org:64022
 rt.096096.xyz:61612
-so.al.coaens.com:4000
 sphinger.f3322.net:11012
 superpostmail.3322.org:1193
 thomastian.duckdns.org:8012
