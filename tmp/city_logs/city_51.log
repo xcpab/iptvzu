@@ -1,35 +1,36 @@
 ======== 开始检索 重庆电信 ========
 从 'ip/重庆电信_ip.txt' 读取 IP 并添加到检测列表
 开始连通性检测（并发 50）...
-连接成功 16 个,开始测速（并发 5）······
-[测速] 106.80.125.50:7788  ->  1.13 M
-[测速] 106.80.124.223:7788  ->  1.31 M
-[测速] 106.80.125.57:7788  ->  1.52 M
-[测速] 14.109.230.241:8181  ->  405.36 k
-[测速] dyzy.pub:8003  ->  410.90 k
-[测速] emby.scanflove.com:7788  ->  1.10 M
-[测速] home.scanflove.com:7788  ->  1.33 M
-[测速] j3455nas.scanflove.com:7788  ->  1.24 M
-[测速] hook.msen.site:8000  ->  406.41 k
-[测速] jsonformat.scanflove.com:7788  ->  1.25 M
-[测速] tz.scanflove.com:7788  ->  1.19 M
-[测速] www.745612.xyz:7788  ->  1.22 M
-[测速] www.home.scanflove.com:7788  ->  1.21 M
-[测速] www.wpfhome.cn:5555  ->  1.56 M
-[测速] www.msen.site:8000  ->  409.96 k
-[测速] www.www.jira.scanflove.com:7788  ->  1.33 M
-测速完成，共 16 条结果。
+连接成功 17 个,开始测速（并发 5）······
+[测速] 106.80.124.223:7788  ->  0.00 B
+[测速] 106.80.125.57:7788  ->  0.00 B
+[测速] 106.80.125.50:7788  ->  0.00 B
+[测速] home.scanflove.com:7788  ->  0.00 B
+[测速] emby.scanflove.com:7788  ->  0.00 B
+[测速] j3455nas.scanflove.com:7788  ->  0.00 B
+[测速] jsonformat.scanflove.com:7788  ->  0.00 B
+[测速] tz.scanflove.com:7788  ->  0.00 B
+[测速] www.745612.xyz:7788  ->  0.00 B
+[测速] 125.80.94.187:8088  ->  921.84 k
+[测速] 14.109.230.241:8181  ->  393.89 k
+[测速] www.home.scanflove.com:7788  ->  0.00 B
+[测速] dyzy.pub:8003  ->  191.80 k
+[测速] www.www.jira.scanflove.com:7788  ->  0.00 B
+[测速] hook.msen.site:8000  ->  374.66 k
+[测速] www.msen.site:8000  ->  305.21 k
+[测速] www.wpfhome.cn:5555  ->  1.25 M
+测速完成，共 17 条结果。
 测速结果排序
 ----- 测速排行（前10）-----
-www.wpfhome.cn:5555    1.56 M
-106.80.125.57:7788     1.52 M
-home.scanflove.com:7788 1.33 M
-www.www.jira.scanflove.com:7788 1.33 M
-106.80.124.223:7788    1.31 M
-jsonformat.scanflove.com:7788 1.25 M
-j3455nas.scanflove.com:7788 1.24 M
-www.745612.xyz:7788    1.22 M
-www.home.scanflove.com:7788 1.21 M
-tz.scanflove.com:7788  1.19 M
+www.wpfhome.cn:5555    1.25 M
+125.80.94.187:8088     921.84 k
+14.109.230.241:8181    393.89 k
+hook.msen.site:8000    374.66 k
+www.msen.site:8000     305.21 k
+dyzy.pub:8003          191.80 k
+106.80.124.223:7788    0.00 B
+106.80.125.50:7788     0.00 B
+106.80.125.57:7788     0.00 B
+emby.scanflove.com:7788 0.00 B
 ---------------------------
 重庆电信 测试完成，生成可用文件：'txt/重庆电信.txt'
