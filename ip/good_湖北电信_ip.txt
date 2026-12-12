@@ -1,6 +1,6 @@
 171.83.46.66:4022
-222.90.103.23:51002
-61.184.232.116:8888
+222.90.103.125:51002
+61.184.232.193:8888
 alist.xicp.fun:52057
 buzzfeed.kqysw.com:4000
 email.kqysw.com:4000
@@ -8,6 +8,7 @@ frp.6411692.xyz:999
 hiliu.myds.me:18088
 hzzzz530.com:4022
 ikuai.hanxiaowang.win:3344
+kexu.mycloudnas.com:8001
 mail.kqysw.com:4000
 mx10.kqysw.com:4000
 nas.lyfkai.cn:19999

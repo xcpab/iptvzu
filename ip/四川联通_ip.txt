@@ -1,2 +1,1 @@
-171.95.8.19:8000
 zhgx.app.sccncd.com:80

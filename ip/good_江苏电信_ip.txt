@@ -41,7 +41,6 @@ www.lsk0131.cn:4022
 www.lsk0131.cn:65432
 www.shpyc.top:8108
 www.yzddy.top:8800
-xuekuan.site:8088
 xurishangcheng.top:10888
 yang.guoping.love:4022
 yun.02i.cn:8000
