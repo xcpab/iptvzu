@@ -4,24 +4,24 @@
 连接成功 14 个,开始测速（并发 5）······
 [测速] 101.wifi98.com:9004  ->  0.00 B
 [测速] 101.wifi98.com:9006  ->  0.00 B
-[测速] 101.wifi98.com:9003  ->  0.00 B
 [测速] 101.wifi98.com:9005  ->  0.00 B
 [测速] 101.wifi98.com:9001  ->  0.00 B
 [测速] 101.wifi98.com:9002  ->  0.00 B
+[测速] 101.wifi98.com:9003  ->  0.00 B
 [测速] bnas.ayemovie.top:5555  ->  0.00 B
 [测速] 101.wifi98.com:9007  ->  0.00 B
 [测速] 101.wifi98.com:9009  ->  0.00 B
 [测速] 101.wifi98.com:9008  ->  0.00 B
-[测速] www.subokai.top:4022  ->  0.00 B
-[测速] fb4wd00001.f3322.net:1111  ->  1.01 M
-[测速] itv.ghwxhouse.com:8089  ->  1.02 M
-[测速] www.hywy.top:6639  ->  1.02 M
+[测速] itv.ghwxhouse.com:8089  ->  0.00 B
+[测速] fb4wd00001.f3322.net:1111  ->  277.18 k
+[测速] www.hywy.top:6639  ->  912.09 k
+[测速] www.subokai.top:4022  ->  1.01 M
 测速完成，共 14 条结果。
 测速结果排序
 ----- 测速排行（前10）-----
-itv.ghwxhouse.com:8089 1.02 M
-www.hywy.top:6639      1.02 M
-fb4wd00001.f3322.net:1111 1.01 M
+www.subokai.top:4022   1.01 M
+www.hywy.top:6639      912.09 k
+fb4wd00001.f3322.net:1111 277.18 k
 101.wifi98.com:9001    0.00 B
 101.wifi98.com:9002    0.00 B
 101.wifi98.com:9003    0.00 B
