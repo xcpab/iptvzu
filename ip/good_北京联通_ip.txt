@@ -1,4 +1,4 @@
-111.196.134.194:20000
+111.196.133.116:20000
 114.246.183.252:8888
 114.254.39.164:18888
 221.219.99.44:8005
@@ -31,6 +31,8 @@ vpn.famcloud.top:9878
 www.49156116.xyz:23234
 www.irisxxd.cn:8000
 www.irisxxd.cn:8888
+www.jianxiao.net:2321
+www.jianxiao.net:2322
 www.lichuncat.cn:4022
 www.ljun.cc:4022
 www.photoby.us:28012
