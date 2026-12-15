@@ -1,5 +1,5 @@
 171.83.46.66:4022
-222.90.103.219:51002
+222.90.103.171:51002
 61.184.232.39:8888
 alist.xicp.fun:52057
 buzzfeed.kqysw.com:4000
@@ -37,4 +37,3 @@ xk8.top:8001
 xs.6411692.xyz:999
 xuanxindong.mycloudnas.com:10001
 yong1166.vicp.net:9999
-zhangkx717.cn:9999
