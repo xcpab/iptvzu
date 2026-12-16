@@ -135,8 +135,8 @@ CETV1,http://ipipip/rtp/239.94.1.2:5140$1080p
 嘉佳卡通,http://ipipip/rtp/239.94.1.10:5140$576p
 云看熊猫1,http://ipipip/rtp/239.94.1.11:5140
 大爱四川专区,http://ipipip/rtp/239.94.1.12:5140$1080p
-大爱四川专区,http://ipipip/rtp/239.94.1.13:5140$1080p
-大爱四川专区,http://ipipip/rtp/239.94.1.14:5140$1080p
+大爱旅游专区,http://ipipip/rtp/239.94.1.13:5140$1080p
+大爱生活专区,http://ipipip/rtp/239.94.1.14:5140$1080p
 大爱时尚专区,http://ipipip/rtp/239.94.1.15:5140$1080p
 CETV2,http://ipipip/rtp/239.94.1.19:5140$576p
 CETV4,http://ipipip/rtp/239.94.1.20:5140$1080p
