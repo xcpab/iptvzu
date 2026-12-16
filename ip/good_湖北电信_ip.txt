@@ -1,5 +1,4 @@
 171.83.46.66:4022
-222.90.103.149:51002
 61.184.232.39:8888
 alist.xicp.fun:52057
 buzzfeed.kqysw.com:4000
@@ -16,6 +15,7 @@ ping.kqysw.com:4000
 poczta.kqysw.com:4000
 rg.kqysw.com:4000
 salaqueer.kqysw.com:4000
+site.zhouqi.homes:4022
 sy.mc.paulli.fun:8188
 testportal.kqysw.com:4000
 ud.mc.paulli.fun:8188
