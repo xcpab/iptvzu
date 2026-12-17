@@ -19,7 +19,6 @@ salaqueer.kqysw.com:4000
 site.zhouqi.homes:4022
 sy.mc.paulli.fun:8188
 testportal.kqysw.com:4000
-ud.mc.paulli.fun:8188
 www.3872327.top:1225
 www.661130.xyz:8188
 www.ct123.online:8188
