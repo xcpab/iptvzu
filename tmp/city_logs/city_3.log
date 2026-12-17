@@ -1,65 +1,67 @@
 ======== 开始检索 江苏电信 ========
 从 'ip/江苏电信_ip.txt' 读取 IP 并添加到检测列表
 开始连通性检测（并发 50）...
-连接成功 46 个,开始测速（并发 5）······
-[测速] 121.237.245.192:8888  ->  12.83 k
-[测速] 121.237.245.211:8888  ->  236.68 k
-[测速] 980413.xyz:6000  ->  106.42 k
-[测速] 58.212.158.88:4022  ->  1.03 M
-[测速] 202.8090pc.cn:58888  ->  832.38 k
-[测速] 222.92.94.26:9889  ->  1.00 M
+连接成功 48 个,开始测速（并发 5）······
+[测速] 121.237.245.211:8888  ->  220.23 k
+[测速] 121.237.245.192:8888  ->  21.43 k
+[测速] 121.237.245.5:8888  ->  212.60 k
+[测速] 49.71.188.6:4022  ->  1022.71 k
+[测速] 202.8090pc.cn:58888  ->  790.93 k
+[测速] 222.92.94.26:9889  ->  1.02 M
 [测速] dx.joygala.cn:8118  ->  0.00 B
-[测速] erp.ck.wiki:4022  ->  999.47 k
-[测速] ali.wxj520.top:8188  ->  1.02 M
-[测速] duanht.top:4000  ->  998.36 k
+[测速] 58.212.158.88:4022  ->  1.03 M
+[测速] 980413.xyz:6000  ->  168.50 k
 [测速] aes.jwjh.org:4022  ->  1.03 M
-[测速] gcc125.myds.me:6888  ->  749.30 k
-[测速] h.vanshun.com:8802  ->  1022.93 k
-[测速] hjteam.cn:4022  ->  1.03 M
+[测速] ali.wxj520.top:8188  ->  1.02 M
+[测速] duanht.top:4000  ->  1021.67 k
+[测速] erp.ck.wiki:4022  ->  1.02 M
+[测速] h.vanshun.com:8802  ->  987.90 k
+[测速] gcc125.myds.me:6888  ->  1.03 M
+[测速] hjteam.cn:4022  ->  1.02 M
+[测速] home.amucn.net:8800  ->  187.44 k
+[测速] huijie5421.cn:8800  ->  954.44 k
 [测速] j1900.silicaite.com:58888  ->  1.02 M
-[测速] home.amucn.net:8800  ->  105.88 k
-[测速] huijie5421.cn:8800  ->  1015.39 k
-[测速] j1900.silicaite.top:58888  ->  1.03 M
-[测速] jstxsheng.com:28088  ->  841.93 k
-[测速] nas.linktou.top:6001  ->  0.00 B
-[测速] mail.ck.wiki:4022  ->  813.16 k
-[测速] kd2.gcc125.top:6888  ->  1.02 M
-[测速] kd3.gcc125.top:6888  ->  1.02 M
+[测速] kd2.gcc125.top:6888  ->  972.87 k
+[测速] kd3.gcc125.top:6888  ->  997.46 k
+[测速] j1900.silicaite.top:58888  ->  1.02 M
+[测速] jstxsheng.com:28088  ->  184.46 k
 [测速] kouki.pro:8888  ->  1.03 M
-[测速] njbobo.com:4022  ->  1.03 M
-[测速] njbobo.mycloudnas.com:4022  ->  1.03 M
-[测速] openwrt.shpyc.top:8108  ->  1.03 M
-[测速] qh.diaglepm.cn:8333  ->  824.38 k
+[测速] mail.ck.wiki:4022  ->  1.02 M
+[测速] nas.linktou.top:6001  ->  0.00 B
+[测速] njbobo.mycloudnas.com:4022  ->  1.02 M
+[测速] njbobo.com:4022  ->  988.62 k
+[测速] openwrt.shpyc.top:8108  ->  1.01 M
+[测速] qh.diaglepm.cn:8333  ->  807.68 k
 [测速] speed.hjteam.cn:4022  ->  1.02 M
-[测速] st.dhdasheng.cn:8188  ->  1.01 M
-[测速] tlntbgs.rdswkj.cn:8889  ->  1.02 M
-[测速] tlntbgs.synology.me:8889  ->  1.03 M
-[测速] tv.shpyc.top:8108  ->  1.02 M
-[测速] vpn.a5521.top:9889  ->  1.03 M
-[测速] www.922928.de:5888  ->  1.03 M
-[测速] www.duanht.top:4000  ->  1.03 M
+[测速] st.dhdasheng.cn:8188  ->  964.99 k
+[测速] tlntbgs.synology.me:8889  ->  1.02 M
+[测速] tlntbgs.rdswkj.cn:8889  ->  1.01 M
+[测速] tv.shpyc.top:8108  ->  1014.75 k
+[测速] vpn.a5521.top:9889  ->  1.02 M
+[测速] www.922928.de:5888  ->  1.02 M
+[测速] www.duanht.top:4000  ->  1.00 M
 [测速] www.frankgb.cn:4022  ->  1.04 M
-[测速] www.huijie5421.cn:8800  ->  1.01 M
-[测速] www.jstxsheng.com:28088  ->  905.40 k
-[测速] www.lsk0131.cn:4022  ->  1.03 M
-[测速] z.d4p.cn:8000  ->  0.00 B
+[测速] www.huijie5421.cn:8800  ->  964.84 k
+[测速] www.jstxsheng.com:28088  ->  192.50 k
+[测速] www.lsk0131.cn:4022  ->  1.02 M
 [测速] www.lsk0131.cn:65432  ->  1.02 M
-[测速] www.shpyc.top:8108  ->  1.03 M
-[测速] www.yzddy.top:8800  ->  1.03 M
-[测速] yang.guoping.love:4022  ->  296.00 B
-[测速] yun.02i.cn:8000  ->  1.03 M
-测速完成，共 46 条结果。
+[测速] www.shpyc.top:8108  ->  1.01 M
+[测速] z.d4p.cn:8000  ->  0.00 B
+[测速] www.yzddy.top:8800  ->  1.02 M
+[测速] yang.guoping.love:4022  ->  971.36 k
+[测速] yun.02i.cn:8000  ->  1.01 M
+测速完成，共 48 条结果。
 测速结果排序
 ----- 测速排行（前10）-----
 www.frankgb.cn:4022    1.04 M
-www.922928.de:5888     1.03 M
-hjteam.cn:4022         1.03 M
-tlntbgs.synology.me:8889 1.03 M
 aes.jwjh.org:4022      1.03 M
-j1900.silicaite.top:58888 1.03 M
-njbobo.mycloudnas.com:4022 1.03 M
-kouki.pro:8888         1.03 M
 58.212.158.88:4022     1.03 M
-vpn.a5521.top:9889     1.03 M
+kouki.pro:8888         1.03 M
+gcc125.myds.me:6888    1.03 M
+222.92.94.26:9889      1.02 M
+njbobo.mycloudnas.com:4022 1.02 M
+erp.ck.wiki:4022       1.02 M
+www.yzddy.top:8800     1.02 M
+tlntbgs.synology.me:8889 1.02 M
 ---------------------------
 江苏电信 测试完成，生成可用文件：'txt/江苏电信.txt'
