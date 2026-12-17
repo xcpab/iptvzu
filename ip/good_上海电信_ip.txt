@@ -1,4 +1,5 @@
 116.230.54.130:33988
+116.233.67.80:8899
 1266.kshome1266.top:8701
 180.172.67.110:10001
 204315.xyz:20204
@@ -6,8 +7,6 @@
 800128.xyz:62888
 aima.520006.xyz:10855
 autodiscover.wuyc.top:20009
-cloud.sunrisecom.cn:8888
-cloud.sunrisecom.wang:8888
 demo.medrun.cn:4022
 home.chyyun.com:33988
 home.wscxy.fun:30100

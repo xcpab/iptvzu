@@ -1,9 +1,10 @@
 171.83.46.66:4022
+221.232.102.84:4022
+222.90.103.149:51002
 61.184.232.39:8888
 alist.xicp.fun:52057
 buzzfeed.kqysw.com:4000
 email.kqysw.com:4000
-hiliu.myds.me:18088
 hzzzz530.com:4022
 ikuai.hanxiaowang.win:3344
 mail.kqysw.com:4000
@@ -23,7 +24,6 @@ www.3872327.top:1225
 www.661130.xyz:8188
 www.ct123.online:8188
 www.gaochao.host:4022
-www.hiliu.myds.me:18088
 www.zyhfm.com:8088
 xiaodan.website:8888
 xuanxindong.mycloudnas.com:10001
