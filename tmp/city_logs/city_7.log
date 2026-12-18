@@ -3,48 +3,48 @@
 开始连通性检测（并发 50）...
 连接成功 31 个,开始测速（并发 5）······
 [测速] 222.90.103.125:51002  ->  0.00 B
-[测速] 171.83.46.66:4022  ->  801.57 k
-[测速] 61.184.232.39:8888  ->  442.39 k
-[测速] 221.232.103.20:4022  ->  478.47 k
-[测速] alist.xicp.fun:52057  ->  26.48 k
-[测速] 221.232.102.84:4022  ->  476.65 k
-[测速] buzzfeed.kqysw.com:4000  ->  679.75 k
-[测速] email.kqysw.com:4000  ->  750.55 k
-[测速] hzzzz530.com:4022  ->  478.45 k
-[测速] ikuai.hanxiaowang.win:3344  ->  211.19 k
-[测速] mail.kqysw.com:4000  ->  676.34 k
-[测速] mx10.kqysw.com:4000  ->  671.48 k
-[测速] note.kqysw.com:4000  ->  694.20 k
-[测速] padwdn.kqysw.com:4000  ->  672.76 k
-[测速] paul.paulli.fun:8188  ->  1000.02 k
-[测速] ping.kqysw.com:4000  ->  687.48 k
-[测速] poczta.kqysw.com:4000  ->  728.90 k
-[测速] rg.kqysw.com:4000  ->  730.91 k
-[测速] salaqueer.kqysw.com:4000  ->  738.82 k
-[测速] sy.mc.paulli.fun:8188  ->  1020.76 k
-[测速] site.zhouqi.homes:4022  ->  478.82 k
-[测速] ud.mc.paulli.fun:8188  ->  1011.20 k
-[测速] testportal.kqysw.com:4000  ->  757.10 k
-[测速] www.3872327.top:1225  ->  395.16 k
+[测速] 61.184.232.45:8888  ->  473.56 k
+[测速] 171.83.46.66:4022  ->  967.58 k
+[测速] 221.232.103.20:4022  ->  121.86 k
+[测速] alist.xicp.fun:52057  ->  23.43 k
+[测速] 221.232.102.84:4022  ->  485.81 k
+[测速] buzzfeed.kqysw.com:4000  ->  722.96 k
+[测速] ikuai.hanxiaowang.win:3344  ->  221.77 k
+[测速] mail.kqysw.com:4000  ->  756.40 k
+[测速] email.kqysw.com:4000  ->  645.90 k
+[测速] hzzzz530.com:4022  ->  477.14 k
+[测速] mx10.kqysw.com:4000  ->  708.28 k
+[测速] note.kqysw.com:4000  ->  759.91 k
+[测速] poczta.kqysw.com:4000  ->  857.90 k
+[测速] paul.paulli.fun:8188  ->  219.39 k
+[测速] ping.kqysw.com:4000  ->  946.42 k
+[测速] padwdn.kqysw.com:4000  ->  727.50 k
+[测速] rg.kqysw.com:4000  ->  909.33 k
+[测速] salaqueer.kqysw.com:4000  ->  903.02 k
+[测速] testportal.kqysw.com:4000  ->  861.20 k
+[测速] sy.mc.paulli.fun:8188  ->  1018.94 k
+[测速] ud.mc.paulli.fun:8188  ->  202.78 k
+[测速] site.zhouqi.homes:4022  ->  97.38 k
+[测速] www.3872327.top:1225  ->  421.57 k
 [测速] www.zyhfm.com:8088  ->  0.00 B
-[测速] www.661130.xyz:8188  ->  1008.77 k
+[测速] www.661130.xyz:8188  ->  1.00 M
 [测速] www.gaochao.host:4022  ->  0.00 B
-[测速] www.ct123.online:8188  ->  41.29 k
-[测速] xiaodan.website:8888  ->  465.77 k
-[测速] xuanxindong.mycloudnas.com:10001  ->  58.30 k
-[测速] yong1166.vicp.net:9999  ->  256.13 k
+[测速] www.ct123.online:8188  ->  126.59 k
+[测速] xiaodan.website:8888  ->  467.23 k
+[测速] xuanxindong.mycloudnas.com:10001  ->  101.37 k
+[测速] yong1166.vicp.net:9999  ->  240.06 k
 测速完成，共 31 条结果。
 测速结果排序
 ----- 测速排行（前10）-----
-sy.mc.paulli.fun:8188  1020.76 k
-ud.mc.paulli.fun:8188  1011.20 k
-www.661130.xyz:8188    1008.77 k
-paul.paulli.fun:8188   1000.02 k
-171.83.46.66:4022      801.57 k
-testportal.kqysw.com:4000 757.10 k
-email.kqysw.com:4000   750.55 k
-salaqueer.kqysw.com:4000 738.82 k
-rg.kqysw.com:4000      730.91 k
-poczta.kqysw.com:4000  728.90 k
+www.661130.xyz:8188    1.00 M
+sy.mc.paulli.fun:8188  1018.94 k
+171.83.46.66:4022      967.58 k
+ping.kqysw.com:4000    946.42 k
+rg.kqysw.com:4000      909.33 k
+salaqueer.kqysw.com:4000 903.02 k
+testportal.kqysw.com:4000 861.20 k
+poczta.kqysw.com:4000  857.90 k
+note.kqysw.com:4000    759.91 k
+mail.kqysw.com:4000    756.40 k
 ---------------------------
 湖北电信 测试完成，生成可用文件：'txt/湖北电信.txt'
