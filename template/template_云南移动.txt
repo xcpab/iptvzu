@@ -1,9 +1,19 @@
-江苏卫视4K,http://ipipip/rtp/228.0.3.249:6799
-东方卫视4K,http://ipipip/rtp/228.0.3.218:6735
 山东卫视4K,http://ipipip/rtp/228.0.3.209:6717
 湖南卫视4K,http://ipipip/rtp/228.0.3.211:6721
 四川卫视4K,http://ipipip/rtp/228.0.3.212:6723
 浙江卫视4K,http://ipipip/rtp/228.0.3.213:6725
+北京卫视4K,http://ipipip/rtp/228.0.3.214:6727
+深圳卫视4K,http://ipipip/rtp/228.0.3.215:6729
+广东卫视4K,http://ipipip/rtp/228.0.3.216:6731
+东方卫视4K,http://ipipip/rtp/228.0.3.218:6735
+天津卫视4K,http://ipipip/rtp/228.0.0.222:6044
+江西卫视4K,http://ipipip/rtp/228.0.0.239:6079
+重庆卫视4K,http://ipipip/rtp/228.0.0.240:6081
+贵州卫视4K,http://ipipip/rtp/228.0.0.241:6083
+辽宁卫视4K,http://ipipip/rtp/228.0.3.247:6795
+江苏卫视4K,http://ipipip/rtp/228.0.3.249:6799
+CCTV4K,http://ipipip/rtp/228.0.3.242:6783
+多彩文体4K,http://ipipip/rtp/228.0.3.82:6463
 CCTV-1 综合,http://ipipip/rtp/228.0.0.101:5051
 CCTV-2 财经,http://ipipip/rtp/228.0.0.102:5052
 CCTV-3 综艺,http://ipipip/rtp/228.0.0.3:5003
@@ -19,6 +29,7 @@ CCTV-12 社会与法,http://ipipip/rtp/228.0.0.112:5062
 CCTV-13 新闻,http://ipipip/rtp/228.0.0.13:5013
 CCTV-14 少儿,http://ipipip/rtp/228.0.0.114:5064
 CCTV-15 音乐,http://ipipip/rtp/228.0.0.15:5015
+CCTV-16 奥林匹克,http://ipipip/rtp/228.0.3.200:6401
 云南卫视,http://ipipip/rtp/228.0.1.200:5400
 云南都市,http://ipipip/rtp/228.0.1.201:5401
 云南影视,http://ipipip/rtp/228.0.1.205:5405
