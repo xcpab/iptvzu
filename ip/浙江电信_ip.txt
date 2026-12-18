@@ -20,6 +20,7 @@ dous.cc:4023
 family-ph.vividnian.com:8188
 hjro.cn:9999
 home.lqddb.com:44022
+www.slq888.cn:9999
 hzmaidu.com:8090
 iptvv.awifi.vip:65111
 jellyfin.eversouthhangzhou.com.cn:8188

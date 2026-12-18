@@ -341,15 +341,23 @@
 驻马店公共,http://pull-hsbj.vzan.com/v/slowlive_692736859757132846.flv
 驻马店公共,webview://https://dufroq.vnet.weizan.cn/live/page/1835926220
 
-十堰新闻综合,http://play-hwgy.vzan.com/slowlive/687885422202942639/live.m3u8
-十堰新闻综合,http://r8.vzan.com/v/slowlive_687885422202942639.m3u8
-十堰新闻综合,http://r8.vzan.com/v/slowlive_687885422202942639.flv
-十堰新闻综合,webview://https://dnkmgc.vnet.weizan.cn/live/tvchat-622879110
+十堰新闻综合,http://p8.vzan.com/slowlive/107436374931822089/live.m3u8
+十堰新闻综合,http://p8.0784.cn/slowlive/107436374931822089/live.m3u8
+十堰新闻综合,http://r8.vzan.com/v/slowlive_107436374931822089.m3u8
+十堰新闻综合,http://r8.0784.cn/v/slowlive_107436374931822089.m3u8
+十堰新闻综合,http://r8.vzan.com/v/slowlive_107436374931822089.flv
+十堰新闻综合,http://r8.0784.cn/v/slowlive_107436374931822089.flv
+十堰新闻综合,rtmp://r8.vzan.com/v/slowlive_107436374931822089
+十堰新闻综合,rtmp://r8.0784.cn/v/slowlive_107436374931822089
 
-十堰经济旅游,http://play-hwgy.vzan.com/slowlive/701367497774448672/live.m3u8
-十堰经济旅游,http://r8.vzan.com/v/slowlive_701367497774448672.m3u8
-十堰经济旅游,http://r8.vzan.com/v/slowlive_701367497774448672.flv
-十堰经济旅游,webview://https://dnkmgc.vnet.weizan.cn/live/tvchat-1550600621
+十堰经济旅游,http://p8.vzan.com/slowlive/984657316521891422/live.m3u8
+十堰经济旅游,http://p8.0784.cn/slowlive/984657316521891422/live.m3u8
+十堰经济旅游,http://r8.vzan.com/v/slowlive_984657316521891422.m3u8
+十堰经济旅游,http://r8.0784.cn/v/slowlive_984657316521891422.m3u8
+十堰经济旅游,http://r8.vzan.com/v/slowlive_984657316521891422.flv
+十堰经济旅游,http://r8.0784.cn/v/slowlive_984657316521891422.flv
+十堰经济旅游,rtmp://r8.vzan.com/v/slowlive_984657316521891422
+十堰经济旅游,rtmp://r8.0784.cn/v/slowlive_984657316521891422
 
 潜江综合,https://p2hs.vzan.com/slowlive/481008854192202056/live.m3u8
 潜江综合,https://pull-hsbj.vzan.com/v/slowlive_481008854192202056.m3u8
@@ -421,10 +429,13 @@
 隆安综合,http://r8.vzan.com/v/slowlive_761366121648225328.fl
 隆安综合,webview://https://qaksve.vnet.weizan.net/live/page/317853869
 
-七星关综合,webview://https://p8.vzan.com/slowlive/619332743506513871/live.m3u8
-七星关综合,http://r8.vzan.com/v/slowlive_619332743506513871.m3u8
-七星关综合,http://r8.vzan.com/v/slowlive_619332743506513871.flv
-七星关综合,webview://https://kcqvsq.vnet.weizan.cn/live/page/1238781131
+七星关综合,http://p8.0784.cn/slowlive/619332743506513872/live.m3u8
+七星关综合,http://r8.0784.cn/v/slowlive_619332743506513872.m3u8
+七星关综合,http://r8.vzan.com/v/slowlive_619332743506513872.m3u8
+七星关综合,http://r8.0784.cn/v/slowlive_619332743506513872.flv
+七星关综合,http://r8.vzan.com/v/slowlive_619332743506513872.flv
+七星关综合,七星关综合,rtmp://r8.0784.cn/v/slowlive_619332743506513872
+七星关综合,rtmp://r8.vzan.com/v/slowlive_619332743506513872
 
 阆中综合,https://p2hs.vzan.com/slowlive/798833473879633259/live.m3u8
 阆中综合,http://pull-hsbj.vzan.com/v/slowlive_798833473879633259.m3u8
@@ -434,6 +445,10 @@
 南溪综合,http://pull-hsbj.vzan.com/v/slowlive_371673471833525863.m3u8
 南溪综合,http://pull-hsbj.vzan.com/v/slowlive_371673471833525863.flv
 
+犍为综合,http://p8.vzan.com/8376/040469647975556195/live.m3u8
+犍为综合,http://r8.vzan.com/v/8376_040469647975556195.m3u8
+犍为综合,http://r8.vzan.com/v/8376_040469647975556195.flv
+犍为综合,rtmp://r8.vzan.com/v/8376_040469647975556195
 
 金堂综合,http://p8.vzan.com/slowlive/188010566442385577/live.m3u8
 金堂综合,http://r8.vzan.com/v/slowlive_188010566442385577.m3u8
@@ -446,17 +461,30 @@
 库车综合,webview://https://kmqjqa.vnet.weizan.cn/live/page/208366456
 
 
+商丘新闻综合,http://p2hs.vzan.com/slowlive/687682383727945451/live.m3u8
+商丘新闻综合,http://pull-hsbj.vzan.com/v/slowlive_687682383727945451.m3u8
+商丘新闻综合,http://pull-hsbj.vzan.com/v/slowlive_687682383727945451.flv
+
+商丘文体科教,http://p2hs.vzan.com/slowlive/616515129359369331/live.m3u8
+商丘文体科教,http://pull-hsbj.vzan.com/v/slowlive_616515129359369331.m3u8
+商丘文体科教,http://pull-hsbj.vzan.com/v/slowlive_616515129359369331.flv
+
 亚洲卫视,https://p8.vzan.com/slowlive/415983998730568937/live.m3u8
 亚洲卫视,https://r8.vzan.com/v/slowlive_415983998730568937.m3u8
 亚洲卫视,https://r8.vzan.com/v/slowlive_415983998730568937.flv
 亚洲卫视,https://fzuxbb.vnet.weizan.cn/live/page/721277438
-
+玉林新闻综合,https://p8.vzan.com/slowlive/524651394078479865/live.m3u8
+玉林新闻综合,http://r8.vzan.com/v/slowlive_524651394078479865.m3u8
+玉林新闻综合,http://r8.vzan.com/v/slowlive_524651394078479865.flv
 
 绵阳新闻综合,https://p2hs.vzan.com/812528776/317120615035473567/live.m3u8
 绵阳新闻综合,https://pull-hsbj.vzan.com/v/812528776_317120615035473567.m3u8
 绵阳新闻综合,https://pull-hsbj.vzan.com/v/812528776_317120615035473567.flv
 绵阳新闻综合,rtmp://pull-hsbj.vzan.com/v/812528776_317120615035473567
 
+上街综合,http://tvpull.dxhmt.cn:9081/tv/10106-1.m3u8
+荥阳综合,http://tvpull.dxhmt.cn:9081/tv/10182-1.m3u8
+华龙有线,http://tvpull.dxhmt.cn:9081/tv/10902-1.m3u8
 广东
 广州综合,http://tencentplaygzrb01.gztv.com/live/zonghes.m3u8
 广州新闻,http://tencentplaygzrb01.gztv.com/live/xinwen.m3u8
@@ -508,8 +536,9 @@
 福州少儿,http://live.zohi.tv/video/s10001-fztv-4/index.m3u8
 云霄综合,https://live.zzyxxw.com:2443/live/xwzh.m3u8
 邵武综合,http://lxhls.yisoftai.com/live/hw_lxlive.m3u8
-
+金寨综合,http://file.kanjinzhai.cn/hls/jinzhaixw/playlist.m3u8
 江西
+德兴新闻综合,http://218.64.164.152:5021/live_hls/2/playlist.m3u8
 宜春综合,http://liveds-yc.newsyc.com/wetef/sd/live.m3u8
 宜春法治民生,http://liveds-yc.newsyc.com/two/sd/live.m3u8
 章贡综合,http://218.95.14.41:8000/hls/stream0.m3u8
@@ -521,6 +550,7 @@
 瑞金综合,http://play-a2.quklive.com/live/1760408109205119.m3u8
 丰城新闻综合,http://play-sh13.quklive.com/live/1753663315049013.m3u8?auth_key=2078289279-0a5d6fc5967248dfafee7fa442d5503a-0-3b9dc4c709fc2f111eb141a77bd1170c
 新余新闻综合,http://175.178.86.156:8001/hls/w_MGyzT4AuoD4I3TRAoQxjGRQwg74r0M/playlist.m3u8
+新余教育,http://175.178.86.156:8001/hls/EjS3mAHmjLkHp_QRbjPFmrHrjM3zm2rsa/playlist.m3u8
 吉安综合,http://play.jarmt.cn/live/c3756d7171c348539cb9598232390460.m3u8
 吉安公共,http://play.jarmt.cn/live/b7431049d491429db72abcad0422f98c.m3u8
 上饶新闻综合,http://hls.quklive.com/live/play-sh-21.quklive.com/1758679893354090.m3u8?auth_key=2079617060-d88f59f738b64d69b58ac542b98edc52-0-af8b48e2d891ba488c9878f25460e7e5
@@ -629,6 +659,13 @@
 雷波综合,http://lbplay.lbxww.gov.cn/Leiboshijie/Leiboshijie.m3u8?auth_key=1702544056-0-0-48584d0e0ebae2ea300c95882210f3ba
 中江综合,http://bl.zjtvrm.cn/live/zjrmzxzb.m3u8?timestamp=20250617174454&encrypt=7759375eb83dccfe26811155bff1c4be
 华蓥综合,http://218.89.61.237:83/live/xwzh.m3u8
+北川综合,http://dcpull.sctvcloud.com/live/561c239c01881000e4bfd3e600000000/playlist.m3u8
+大英新闻综合,http://zb.dyxrmt.cn:10086/hls/P6nlSMxSg/playlist.m3u8
+凉山新闻综合,https://www.ls666.com/tvlive/nmip-media/channellive/channel114103/playlist.m3u8
+凉山彝语综合,https://www.ls666.com/tvlive/nmip-media/channellive/channel115044/playlist.m3u8
+叙州综合,http://miku-hls.xzcmw.net/jdh-live-miku/112703-374.m3u8
+西昌综合,http://xcfb.screx.com.cn:18085/hlsnew1/channel1.m3u8
+沙湾融媒,http://tvfile.swrmt.cn/nmip-media/channellive/channel100064/playlist.m3u8
 青川综合,http://qcfile.qcrmt.com/nmip-media/channellive/channel100933/playlist.m3u8
 攀枝花新闻综合,http://pzhlive.pzhxinwen.cn/pzhxw/pzh_xw.m3u8?auth_key=1760079276-0-0-3ba55c2971070cdb3b4212fe62481776
 崇州综合,http://livesec.mudu.tv/watch/x6h90s.m3u8
@@ -643,3 +680,7 @@
 达州文化生活,http://file.dzrm.cn/nmip-media/channellive/channel104727/playlist.m3u8
 达州通川,http://file.dzrm.cn/nmip-media/channellive/channel105011/playlist.m3u8
 
+宁德新闻综合,https://live.0593tv.cn/live/ozipx5nu1ryz.m3u8
+宁德文化旅游,https://live.0593tv.cn/live/pq5nedomj7bu.m3u8
+邵武新闻,http://lxhls.yisoftai.com/live/hw_lxlive.m3u8
+云霄综合,http://live.zzyxxw.com:85/live/xwzh.m3u8

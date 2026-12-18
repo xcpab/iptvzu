@@ -203,4 +203,8 @@ IPTV爱体育,http://ipipip/rtp/239.255.30.186:8231
 IPTV爱综艺,http://ipipip/rtp/239.255.30.185:8231
 4K,http://ipipip/rtp/239.255.29.65:8231
 4K,http://ipipip/rtp/239.255.29.66:8231
-
+天津卫视4K,http://ipipip/rtp/239.255.32.175:8008
+江西卫视4K,http://ipipip/rtp/239.255.32.221:8020
+重庆卫视4K,http://ipipip/rtp/239.255.32.223:8040
+辽宁卫视4K,http://ipipip/rtp/239.255.32.225:8044
+贵州卫视4K,http://ipipip/rtp/239.255.32.228:8046
