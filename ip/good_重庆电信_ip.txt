@@ -1,6 +1,7 @@
 106.80.125.186:7788
 106.80.125.58:7788
 106.80.125.61:7788
+14.104.26.49:8883
 dyzy.pub:8003
 emby.scanflove.com:7788
 home.scanflove.com:7788
@@ -9,4 +10,5 @@ jsonformat.scanflove.com:7788
 tz.scanflove.com:7788
 www.745612.xyz:7788
 www.home.scanflove.com:7788
+www.wpfhome.cn:5555
 www.www.jira.scanflove.com:7788

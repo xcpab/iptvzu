@@ -1,4 +1,3 @@
-121.237.245.192:8888
 121.237.245.211:8888
 121.237.245.5:8888
 202.8090pc.cn:58888
@@ -23,7 +22,6 @@ kd2.gcc125.top:6888
 kd3.gcc125.top:6888
 kouki.pro:8888
 mail.ck.wiki:4022
-nas.linktou.top:6001
 njbobo.com:4022
 njbobo.mycloudnas.com:4022
 openwrt.shpyc.top:8108
