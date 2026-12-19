@@ -1,33 +1,31 @@
 ======== 开始检索 重庆电信 ========
 从 'ip/重庆电信_ip.txt' 读取 IP 并添加到检测列表
 开始连通性检测（并发 50）...
-连接成功 14 个,开始测速（并发 5）······
-[测速] emby.scanflove.com:7788  ->  434.43 k
-[测速] 106.80.125.61:7788  ->  537.70 k
-[测速] 106.80.125.186:7788  ->  365.41 k
-[测速] 106.80.125.58:7788  ->  555.51 k
-[测速] 14.104.26.49:8883  ->  409.74 k
-[测速] dyzy.pub:8003  ->  412.91 k
-[测速] home.scanflove.com:7788  ->  416.19 k
-[测速] j3455nas.scanflove.com:7788  ->  245.20 k
-[测速] tz.scanflove.com:7788  ->  321.12 k
-[测速] jsonformat.scanflove.com:7788  ->  335.99 k
-[测速] www.home.scanflove.com:7788  ->  424.65 k
-[测速] www.745612.xyz:7788  ->  372.79 k
-[测速] www.wpfhome.cn:5555  ->  1.45 M
-[测速] www.www.jira.scanflove.com:7788  ->  1.20 M
-测速完成，共 14 条结果。
+连接成功 12 个,开始测速（并发 5）······
+[测速] 106.80.125.58:7788  ->  0.00 B
+[测速] 106.80.125.186:7788  ->  0.00 B
+[测速] emby.scanflove.com:7788  ->  0.00 B
+[测速] home.scanflove.com:7788  ->  0.00 B
+[测速] j3455nas.scanflove.com:7788  ->  0.00 B
+[测速] jsonformat.scanflove.com:7788  ->  0.00 B
+[测速] tz.scanflove.com:7788  ->  0.00 B
+[测速] www.745612.xyz:7788  ->  0.00 B
+[测速] dyzy.pub:8003  ->  68.54 k
+[测速] 14.104.26.49:8883  ->  411.43 k
+[测速] www.wpfhome.cn:5555  ->  1.80 M
+[测速] www.home.scanflove.com:7788  ->  1.25 M
+测速完成，共 12 条结果。
 测速结果排序
 ----- 测速排行（前10）-----
-www.wpfhome.cn:5555    1.45 M
-www.www.jira.scanflove.com:7788 1.20 M
-106.80.125.58:7788     555.51 k
-106.80.125.61:7788     537.70 k
-emby.scanflove.com:7788 434.43 k
-www.home.scanflove.com:7788 424.65 k
-home.scanflove.com:7788 416.19 k
-dyzy.pub:8003          412.91 k
-14.104.26.49:8883      409.74 k
-www.745612.xyz:7788    372.79 k
+www.wpfhome.cn:5555    1.80 M
+www.home.scanflove.com:7788 1.25 M
+14.104.26.49:8883      411.43 k
+dyzy.pub:8003          68.54 k
+106.80.125.186:7788    0.00 B
+106.80.125.58:7788     0.00 B
+emby.scanflove.com:7788 0.00 B
+home.scanflove.com:7788 0.00 B
+j3455nas.scanflove.com:7788 0.00 B
+jsonformat.scanflove.com:7788 0.00 B
 ---------------------------
 重庆电信 测试完成，生成可用文件：'txt/重庆电信.txt'
