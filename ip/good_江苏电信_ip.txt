@@ -38,7 +38,6 @@ www.frankgb.cn:4022
 www.huijie5421.cn:8800
 www.jstxsheng.com:28088
 www.lsk0131.cn:4022
-www.lsk0131.cn:65432
 www.shpyc.top:8108
 www.yzddy.top:8800
 yang.guoping.love:4022
