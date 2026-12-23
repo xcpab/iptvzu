@@ -2,36 +2,36 @@
 从 'ip/安徽电信_ip.txt' 读取 IP 并添加到检测列表
 开始连通性检测（并发 50）...
 连接成功 18 个,开始测速（并发 5）······
-[测速] 509509.xyz:4022  ->  556.24 k
-[测速] chengzhiming.f3322.net:4000  ->  0.00 B
-[测速] chengzhiming.myds.me:4000  ->  0.00 B
-[测速] hsza.f3322.net:4000  ->  0.00 B
-[测速] 114.97.154.108:8888  ->  20.52 k
-[测速] 202.111.192.14:5146  ->  960.54 k
-[测速] 223.247.2.197:18001  ->  1.04 M
-[测速] home.pinkfloyd.cn:5000  ->  798.95 k
-[测速] iptv.ahhmzn.top:2025  ->  1.01 M
-[测速] nas.191919.xyz:8888  ->  19.14 k
-[测速] nicolethree.top:8188  ->  32.67 k
-[测速] op.191919.xyz:8888  ->  34.91 k
-[测速] songruyi.3322.org:9000  ->  726.79 k
-[测速] wang0910.wang:7000  ->  972.37 k
-[测速] www.191919.xyz:8888  ->  14.08 k
-[测速] www.ankang009vip.xyz:8686  ->  987.47 k
-[测速] www.pizhiwei.cn:6688  ->  1.20 M
-[测速] www.whsf.online:8888  ->  177.01 k
+[测速] chengzhiming.f3322.net:4000  ->  54.00 k
+[测速] home.pinkfloyd.cn:5000  ->  0.00 B
+[测速] 202.111.192.14:5146  ->  1004.85 k
+[测速] 223.247.2.197:18001  ->  994.88 k
+[测速] 509509.xyz:4022  ->  858.36 k
+[测速] 114.97.154.108:8888  ->  7.76 k
+[测速] chengzhiming.myds.me:4000  ->  80.78 k
+[测速] songruyi.3322.org:9000  ->  0.00 B
+[测速] hsza.f3322.net:4000  ->  86.45 k
+[测速] nicolethree.top:8188  ->  128.39 k
+[测速] nas.191919.xyz:8888  ->  6.08 k
+[测速] iptv.ahhmzn.top:2025  ->  893.43 k
+[测速] op.191919.xyz:8888  ->  5.92 k
+[测速] wang0910.wang:7000  ->  935.39 k
+[测速] www.191919.xyz:8888  ->  6.31 k
+[测速] www.ankang009vip.xyz:8686  ->  1.02 M
+[测速] www.pizhiwei.cn:6688  ->  1.08 M
+[测速] www.whsf.online:8888  ->  176.72 k
 测速完成，共 18 条结果。
 测速结果排序
 ----- 测速排行（前10）-----
-www.pizhiwei.cn:6688   1.20 M
-223.247.2.197:18001    1.04 M
-iptv.ahhmzn.top:2025   1.01 M
-www.ankang009vip.xyz:8686 987.47 k
-wang0910.wang:7000     972.37 k
-202.111.192.14:5146    960.54 k
-home.pinkfloyd.cn:5000 798.95 k
-songruyi.3322.org:9000 726.79 k
-509509.xyz:4022        556.24 k
-www.whsf.online:8888   177.01 k
+www.pizhiwei.cn:6688   1.08 M
+www.ankang009vip.xyz:8686 1.02 M
+202.111.192.14:5146    1004.85 k
+223.247.2.197:18001    994.88 k
+wang0910.wang:7000     935.39 k
+iptv.ahhmzn.top:2025   893.43 k
+509509.xyz:4022        858.36 k
+www.whsf.online:8888   176.72 k
+nicolethree.top:8188   128.39 k
+hsza.f3322.net:4000    86.45 k
 ---------------------------
 安徽电信 测试完成，生成可用文件：'txt/安徽电信.txt'
