@@ -34,4 +34,3 @@ www.jianxiao.net:2322
 www.lichuncat.cn:4022
 www.ljun.cc:4022
 www.photoby.us:28012
-xiaomayi.ddns.net:5588
