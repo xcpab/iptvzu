@@ -684,3 +684,4 @@
 宁德文化旅游,https://live.0593tv.cn/live/pq5nedomj7bu.m3u8
 邵武新闻,http://lxhls.yisoftai.com/live/hw_lxlive.m3u8
 云霄综合,http://live.zzyxxw.com:85/live/xwzh.m3u8
+
