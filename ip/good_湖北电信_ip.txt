@@ -1,6 +1,7 @@
 171.83.46.66:4022
 221.232.103.20:4022
 222.90.103.88:51002
+61.184.232.45:8888
 alist.xicp.fun:52057
 buzzfeed.kqysw.com:4000
 email.kqysw.com:4000
@@ -18,6 +19,7 @@ salaqueer.kqysw.com:4000
 site.zhouqi.homes:4022
 sy.mc.paulli.fun:8188
 testportal.kqysw.com:4000
+ud.mc.paulli.fun:8188
 www.3872327.top:1225
 www.661130.xyz:8188
 www.ct123.online:8188
@@ -26,3 +28,4 @@ www.zyhfm.com:8088
 xiaodan.website:8888
 xuanxindong.mycloudnas.com:10001
 yong1166.vicp.net:9999
+zhangkx717.cn:9999
