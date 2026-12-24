@@ -13,3 +13,4 @@
 60.223.72.41:8004
 flyriven.synology.me:8001
 fn.122020.xyz:4000
+shanxi.150728.xyz:8001
