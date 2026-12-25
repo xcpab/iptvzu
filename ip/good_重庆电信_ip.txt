@@ -1,14 +1,4 @@
-106.80.124.119:7788
-106.80.125.54:7788
-106.80.125.58:7788
+14.104.26.190:8883
 14.109.225.130:4022
 dyzy.pub:8003
-emby.scanflove.com:7788
-home.scanflove.com:7788
-j3455nas.scanflove.com:7788
-jsonformat.scanflove.com:7788
-tz.scanflove.com:7788
-www.745612.xyz:7788
-www.home.scanflove.com:7788
 www.wpfhome.cn:5555
-www.www.jira.scanflove.com:7788
