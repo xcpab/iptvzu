@@ -1,38 +1,39 @@
 ======== 开始检索 上海电信 ========
 从 'ip/上海电信_ip.txt' 读取 IP 并添加到检测列表
 开始连通性检测（并发 50）...
-连接成功 19 个,开始测速（并发 5）······
+连接成功 20 个,开始测速（并发 5）······
 [测速] 116.233.67.80:8899  ->  0.00 B
-[测速] 800128.xyz:62888  ->  0.00 B
-[测速] cloud.sunrisecom.cn:8888  ->  0.00 B
-[测速] cloud.sunrisecom.wang:8888  ->  0.00 B
-[测速] 1266.kshome1266.top:8701  ->  93.36 k
-[测速] 58.38.99.29:4002  ->  343.19 k
-[测速] aima.520006.xyz:10855  ->  312.29 k
-[测速] 204315.xyz:20204  ->  343.29 k
-[测速] autodiscover.wuyc.top:20009  ->  341.40 k
-[测速] demo.medrun.cn:4022  ->  310.86 k
-[测速] home.chyyun.com:33988  ->  333.31 k
-[测速] home.wscxy.fun:30100  ->  41.26 k
-[测速] liuwenxiaokevin.top:14044  ->  31.84 k
-[测速] qts.wuyc.top:20009  ->  342.72 k
-[测速] rongrong.me:14022  ->  343.23 k
-[测速] www.800128.xyz:62888  ->  0.00 B
-[测速] wsc2007123.myds.me:30100  ->  31.94 k
-[测速] www.rogerxlj.top:9998  ->  341.24 k
-[测速] www.rongrong.me:14022  ->  343.03 k
-测速完成，共 19 条结果。
+[测速] 116.230.54.84:33988  ->  335.25 k
+[测速] 1266.kshome1266.top:8701  ->  30.85 k
+[测速] 58.38.99.29:4002  ->  343.58 k
+[测速] 204315.xyz:20204  ->  342.81 k
+[测速] 800128.xyz:62888  ->  342.78 k
+[测速] aima.520006.xyz:10855  ->  335.69 k
+[测速] autodiscover.wuyc.top:20009  ->  341.98 k
+[测速] cloud.sunrisecom.cn:8888  ->  132.09 k
+[测速] cloud.sunrisecom.wang:8888  ->  157.25 k
+[测速] home.chyyun.com:33988  ->  343.10 k
+[测速] demo.medrun.cn:4022  ->  190.90 k
+[测速] home.wscxy.fun:30100  ->  342.04 k
+[测速] liuwenxiaokevin.top:14044  ->  343.23 k
+[测速] www.800128.xyz:62888  ->  343.07 k
+[测速] qts.wuyc.top:20009  ->  341.27 k
+[测速] rongrong.me:14022  ->  318.47 k
+[测速] wsc2007123.myds.me:30100  ->  294.34 k
+[测速] www.rogerxlj.top:9998  ->  220.66 k
+[测速] www.rongrong.me:14022  ->  327.71 k
+测速完成，共 20 条结果。
 测速结果排序
 ----- 测速排行（前10）-----
-204315.xyz:20204       343.29 k
-rongrong.me:14022      343.23 k
-58.38.99.29:4002       343.19 k
-www.rongrong.me:14022  343.03 k
-qts.wuyc.top:20009     342.72 k
-autodiscover.wuyc.top:20009 341.40 k
-www.rogerxlj.top:9998  341.24 k
-home.chyyun.com:33988  333.31 k
-aima.520006.xyz:10855  312.29 k
-demo.medrun.cn:4022    310.86 k
+58.38.99.29:4002       343.58 k
+liuwenxiaokevin.top:14044 343.23 k
+home.chyyun.com:33988  343.10 k
+www.800128.xyz:62888   343.07 k
+204315.xyz:20204       342.81 k
+800128.xyz:62888       342.78 k
+home.wscxy.fun:30100   342.04 k
+autodiscover.wuyc.top:20009 341.98 k
+qts.wuyc.top:20009     341.27 k
+aima.520006.xyz:10855  335.69 k
 ---------------------------
 上海电信 测试完成，生成可用文件：'txt/上海电信.txt'

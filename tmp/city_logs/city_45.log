@@ -1,23 +1,25 @@
 ======== 开始检索 福建电信 ========
 从 'ip/福建电信_ip.txt' 读取 IP 并添加到检测列表
 开始连通性检测（并发 50）...
-连接成功 7 个,开始测速（并发 5）······
-[测速] cn04.qianmoip.win:5000  ->  125.25 k
-[测速] e3.woc.iiiya.cn:18888  ->  42.65 k
-[测速] e1.woc.iiiya.cn:18888  ->  81.21 k
-[测速] nas01.misaka.show:5000  ->  335.53 k
-[测速] woc.iiiya.cn:18888  ->  119.54 k
-[测速] remote.jackye.site:8000  ->  229.83 k
+连接成功 8 个,开始测速（并发 5）······
+[测速] e1.woc.iiiya.cn:18888  ->  370.16 k
+[测速] 222.79.177.10:8000  ->  448.56 k
+[测速] nas01.misaka.show:5000  ->  372.49 k
+[测速] e3.woc.iiiya.cn:18888  ->  294.96 k
+[测速] remote.jackye.site:8000  ->  474.75 k
+[测速] cn04.qianmoip.win:5000  ->  198.98 k
 [测速] www.ct123.online:8188  ->  0.00 B
-测速完成，共 7 条结果。
+[测速] woc.iiiya.cn:18888  ->  140.75 k
+测速完成，共 8 条结果。
 测速结果排序
 ----- 测速排行（前10）-----
-nas01.misaka.show:5000 335.53 k
-remote.jackye.site:8000 229.83 k
-cn04.qianmoip.win:5000 125.25 k
-woc.iiiya.cn:18888     119.54 k
-e1.woc.iiiya.cn:18888  81.21 k
-e3.woc.iiiya.cn:18888  42.65 k
+remote.jackye.site:8000 474.75 k
+222.79.177.10:8000     448.56 k
+nas01.misaka.show:5000 372.49 k
+e1.woc.iiiya.cn:18888  370.16 k
+e3.woc.iiiya.cn:18888  294.96 k
+cn04.qianmoip.win:5000 198.98 k
+woc.iiiya.cn:18888     140.75 k
 www.ct123.online:8188  0.00 B
 ---------------------------
 福建电信 测试完成，生成可用文件：'txt/福建电信.txt'

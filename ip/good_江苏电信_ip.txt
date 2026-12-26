@@ -24,7 +24,6 @@ njbobo.mycloudnas.com:4022
 openwrt.shpyc.top:8108
 qh.diaglepm.cn:8333
 speed.hjteam.cn:4022
-st.dhdasheng.cn:8188
 tlntbgs.rdswkj.cn:8889
 tlntbgs.synology.me:8889
 tv.shpyc.top:8108
