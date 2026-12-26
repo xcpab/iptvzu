@@ -1,7 +1,6 @@
 202.111.192.14:5146
 223.247.2.197:18001
 509509.xyz:4022
-chengzhiming.f3322.net:4000
 chengzhiming.myds.me:4000
 home.pinkfloyd.cn:5000
 hsza.f3322.net:4000
