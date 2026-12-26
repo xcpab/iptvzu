@@ -1,4 +1,5 @@
 111.196.133.116:20000
+114.254.38.195:18888
 223.72.107.131:9999
 6.triq.cc:8012
 bigy.timwin.top:5400
@@ -10,7 +11,6 @@ guoxue7.3322.org:57022
 guoxue7.xicp.net:57022
 happylive.asuscomm.com:8888
 home.chenjl.com:5000
-home.chenjl.com:9999
 home.zgnc.fun:8822
 home.zgnc.fun:8823
 joyznm.i234.me:20000

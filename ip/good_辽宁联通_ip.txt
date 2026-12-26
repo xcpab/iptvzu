@@ -7,6 +7,7 @@
 101.wifi98.com:9007
 101.wifi98.com:9008
 101.wifi98.com:9009
+113.224.176.225:5555
 bnas.ayemovie.top:5555
 fb4wd00001.f3322.net:1111
 libretv.ayemovie.top:5555

@@ -5,7 +5,6 @@
 980413.xyz:6000
 aes.jwjh.org:4022
 ali.wxj520.top:8188
-duanht.top:4000
 dx.joygala.cn:8118
 erp.ck.wiki:4022
 gcc125.myds.me:6888
@@ -31,7 +30,6 @@ tlntbgs.synology.me:8889
 tv.shpyc.top:8108
 vpn.a5521.top:9889
 www.922928.de:5888
-www.duanht.top:4000
 www.frankgb.cn:4022
 www.huijie5421.cn:8800
 www.jstxsheng.com:28088

@@ -1,31 +1,34 @@
 ======== 开始检索 重庆电信 ========
 从 'ip/重庆电信_ip.txt' 读取 IP 并添加到检测列表
 开始连通性检测（并发 50）...
-连接成功 12 个,开始测速（并发 5）······
-[测速] emby.scanflove.com:7788  ->  134.74 k
-[测速] j3455nas.scanflove.com:7788  ->  119.94 k
-[测速] 106.80.125.182:7788  ->  173.62 k
-[测速] 14.104.26.190:8883  ->  377.80 k
-[测速] dyzy.pub:8003  ->  358.26 k
-[测速] home.scanflove.com:7788  ->  244.15 k
-[测速] www.745612.xyz:7788  ->  226.00 k
-[测速] www.home.scanflove.com:7788  ->  299.26 k
-[测速] tz.scanflove.com:7788  ->  257.82 k
-[测速] www.wpfhome.cn:5555  ->  1.36 M
-[测速] jsonformat.scanflove.com:7788  ->  166.79 k
-[测速] www.www.jira.scanflove.com:7788  ->  242.77 k
-测速完成，共 12 条结果。
+连接成功 15 个,开始测速（并发 5）······
+[测速] 106.80.125.178:7788  ->  0.00 B
+[测速] 106.80.125.53:7788  ->  0.00 B
+[测速] 106.80.125.58:7788  ->  0.00 B
+[测速] 14.104.26.190:8883  ->  413.79 k
+[测速] 14.109.229.230:8181  ->  283.07 k
+[测速] dyzy.pub:8003  ->  402.03 k
+[测速] emby.scanflove.com:7788  ->  476.77 k
+[测速] j3455nas.scanflove.com:7788  ->  371.93 k
+[测速] home.scanflove.com:7788  ->  296.96 k
+[测速] jsonformat.scanflove.com:7788  ->  348.62 k
+[测速] tz.scanflove.com:7788  ->  280.06 k
+[测速] www.745612.xyz:7788  ->  251.21 k
+[测速] www.home.scanflove.com:7788  ->  204.38 k
+[测速] www.wpfhome.cn:5555  ->  1.38 M
+[测速] www.www.jira.scanflove.com:7788  ->  345.54 k
+测速完成，共 15 条结果。
 测速结果排序
 ----- 测速排行（前10）-----
-www.wpfhome.cn:5555    1.36 M
-14.104.26.190:8883     377.80 k
-dyzy.pub:8003          358.26 k
-www.home.scanflove.com:7788 299.26 k
-tz.scanflove.com:7788  257.82 k
-home.scanflove.com:7788 244.15 k
-www.www.jira.scanflove.com:7788 242.77 k
-www.745612.xyz:7788    226.00 k
-106.80.125.182:7788    173.62 k
-jsonformat.scanflove.com:7788 166.79 k
+www.wpfhome.cn:5555    1.38 M
+emby.scanflove.com:7788 476.77 k
+14.104.26.190:8883     413.79 k
+dyzy.pub:8003          402.03 k
+j3455nas.scanflove.com:7788 371.93 k
+jsonformat.scanflove.com:7788 348.62 k
+www.www.jira.scanflove.com:7788 345.54 k
+home.scanflove.com:7788 296.96 k
+14.109.229.230:8181    283.07 k
+tz.scanflove.com:7788  280.06 k
 ---------------------------
 重庆电信 测试完成，生成可用文件：'txt/重庆电信.txt'
