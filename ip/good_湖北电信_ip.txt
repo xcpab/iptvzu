@@ -1,8 +1,10 @@
 221.232.103.20:4022
-222.90.103.179:51002
+221.232.103.240:4022
+222.90.103.54:51002
 61.184.232.124:8888
 alist.xicp.fun:52057
 buzzfeed.kqysw.com:4000
+cqknas.myqnapcloud.com:8808
 email.kqysw.com:4000
 hzzzz530.com:4022
 ikuai.hanxiaowang.win:3344

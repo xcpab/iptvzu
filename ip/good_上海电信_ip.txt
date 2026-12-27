@@ -1,6 +1,7 @@
 116.233.67.80:8899
 1266.kshome1266.top:8701
 204315.xyz:20204
+58.38.99.29:4002
 800128.xyz:62888
 aima.520006.xyz:10855
 autodiscover.wuyc.top:20009
@@ -14,3 +15,4 @@ rongrong.me:14022
 wsc2007123.myds.me:30100
 www.800128.xyz:62888
 www.rogerxlj.top:9998
+www.rongrong.me:14022
