@@ -1,56 +1,55 @@
 ======== 开始检索 北京联通 ========
 从 'ip/北京联通_ip.txt' 读取 IP 并添加到检测列表
 开始连通性检测（并发 50）...
-连接成功 37 个,开始测速（并发 5）······
+连接成功 36 个,开始测速（并发 5）······
 [测速] bit.famcloud.top:9878  ->  0.00 B
-[测速] bigy.timwin.top:5400  ->  20.42 k
-[测速] 223.72.107.131:9999  ->  963.05 k
-[测速] 111.196.133.116:20000  ->  955.38 k
-[测速] 114.254.38.195:18888  ->  960.32 k
-[测速] 6.triq.cc:8012  ->  962.71 k
-[测速] fnos.cgproxy.cn:4022  ->  0.00 B
+[测速] 114.254.38.195:18888  ->  870.61 k
+[测速] 6.triq.cc:8012  ->  857.19 k
+[测速] 111.196.133.116:20000  ->  708.39 k
+[测速] bj.ljun.me:4022  ->  934.42 k
+[测速] bigy.timwin.top:5400  ->  11.67 k
 [测速] guoxue7.xicp.net:57022  ->  0.00 B
-[测速] bj.ljun.me:4022  ->  964.86 k
+[测速] fnos.cgproxy.cn:4022  ->  0.00 B
+[测速] es.ljun.me:4022  ->  888.60 k
 [测速] happylive.asuscomm.com:8888  ->  0.00 B
-[测速] es.ljun.me:4022  ->  965.82 k
-[测速] guoxue7.3322.org:57022  ->  966.01 k
-[测速] home.chenjl.com:5000  ->  964.21 k
-[测速] home.chenjl.com:9999  ->  965.78 k
-[测速] home.zgnc.fun:8822  ->  1.64 M
-[测速] home.zgnc.fun:8823  ->  1.64 M
-[测速] joyznm.i234.me:20000  ->  966.53 k
-[测速] naslmd2.mycloudnas.com:4022  ->  964.83 k
-[测速] naslmd2.myqnapcloud.com:4022  ->  958.80 k
-[测速] openwrt2.jianxiao.net:2321  ->  961.25 k
-[测速] thomastian.duckdns.org:8012  ->  0.00 B
+[测速] guoxue7.3322.org:57022  ->  926.49 k
+[测速] home.chenjl.com:5000  ->  356.33 k
+[测速] home.chenjl.com:9999  ->  319.65 k
+[测速] home.zgnc.fun:8822  ->  650.31 k
+[测速] home.zgnc.fun:8823  ->  732.16 k
+[测速] joyznm.i234.me:20000  ->  693.45 k
+[测速] naslmd2.mycloudnas.com:4022  ->  60.98 k
+[测速] naslmd2.myqnapcloud.com:4022  ->  46.55 k
+[测速] openwrt2.jianxiao.net:2321  ->  872.07 k
 [测速] qqdwtypm.f3322.org:64022  ->  0.00 B
-[测速] rt.096096.xyz:61612  ->  960.22 k
+[测速] thomastian.duckdns.org:8012  ->  0.00 B
+[测速] rt.096096.xyz:61612  ->  884.35 k
 [测速] vpn.famcloud.top:9878  ->  0.00 B
-[测速] so.al.coaens.com:4000  ->  964.57 k
-[测速] sphinger.f3322.net:11012  ->  957.54 k
-[测速] superpostmail.3322.org:1193  ->  960.70 k
-[测速] triq.cc:8012  ->  958.28 k
-[测速] vpn.5kong.work:18888  ->  950.78 k
-[测速] www.49156116.xyz:23234  ->  961.51 k
-[测速] www.irisxxd.cn:8000  ->  960.94 k
+[测速] so.al.coaens.com:4000  ->  786.49 k
+[测速] sphinger.f3322.net:11012  ->  937.21 k
+[测速] superpostmail.3322.org:1193  ->  897.05 k
+[测速] triq.cc:8012  ->  866.29 k
+[测速] vpn.5kong.work:18888  ->  885.14 k
+[测速] www.49156116.xyz:23234  ->  932.34 k
+[测速] www.irisxxd.cn:8000  ->  927.63 k
 [测速] xiaomayi.ddns.net:5588  ->  0.00 B
-[测速] www.irisxxd.cn:8888  ->  963.21 k
-[测速] www.jianxiao.net:2321  ->  963.02 k
-[测速] www.jianxiao.net:2322  ->  37.15 k
-[测速] www.lichuncat.cn:4022  ->  960.74 k
-[测速] www.ljun.cc:4022  ->  965.37 k
-测速完成，共 37 条结果。
+[测速] www.irisxxd.cn:8888  ->  935.52 k
+[测速] www.jianxiao.net:2321  ->  60.15 k
+[测速] www.jianxiao.net:2322  ->  930.03 k
+[测速] www.lichuncat.cn:4022  ->  935.54 k
+[测速] www.ljun.cc:4022  ->  884.79 k
+测速完成，共 36 条结果。
 测速结果排序
 ----- 测速排行（前10）-----
-home.zgnc.fun:8823     1.64 M
-home.zgnc.fun:8822     1.64 M
-joyznm.i234.me:20000   966.53 k
-guoxue7.3322.org:57022 966.01 k
-es.ljun.me:4022        965.82 k
-home.chenjl.com:9999   965.78 k
-www.ljun.cc:4022       965.37 k
-bj.ljun.me:4022        964.86 k
-naslmd2.mycloudnas.com:4022 964.83 k
-so.al.coaens.com:4000  964.57 k
+sphinger.f3322.net:11012 937.21 k
+www.lichuncat.cn:4022  935.54 k
+www.irisxxd.cn:8888    935.52 k
+bj.ljun.me:4022        934.42 k
+www.49156116.xyz:23234 932.34 k
+www.jianxiao.net:2322  930.03 k
+www.irisxxd.cn:8000    927.63 k
+guoxue7.3322.org:57022 926.49 k
+superpostmail.3322.org:1193 897.05 k
+es.ljun.me:4022        888.60 k
 ---------------------------
 北京联通 测试完成，生成可用文件：'txt/北京联通.txt'

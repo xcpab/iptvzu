@@ -22,6 +22,7 @@ slq888.cn:9999
 sss918.synology.me:8000
 t.zjhuct.icu:8888
 t.zjhuct.icu:8889
+tony.f3322.net:4023
 www.eversouthhangzhou.org.cn:8188
 www.kod.nlmxy.cn:4000
 www.li0580.top:4022
@@ -30,6 +31,7 @@ www.nlmxy.top:4000
 www.pineapple33.cn:5768
 www.slq888.cn:9999
 www.www.www.www.www.www.www.www.kod.nlmxy.cn:4000
+xnnas.com:4023
 yun.cnlvan.cn:18888
 yun.cnlvan.cn:8888
 yun.cnlvan.me:8888
