@@ -2,34 +2,34 @@
 从 'ip/重庆电信_ip.txt' 读取 IP 并添加到检测列表
 开始连通性检测（并发 50）...
 连接成功 16 个,开始测速（并发 5）······
-[测速] 106.80.125.178:7788  ->  0.00 B
-[测速] 106.80.125.58:7788  ->  0.00 B
-[测速] emby.scanflove.com:7788  ->  0.00 B
-[测速] 106.80.125.53:7788  ->  0.00 B
-[测速] dyzy.pub:8003  ->  409.75 k
-[测速] 14.109.225.8:4022  ->  415.33 k
-[测速] hook.msen.site:8000  ->  411.06 k
-[测速] j3455nas.scanflove.com:7788  ->  813.81 k
-[测速] home.scanflove.com:7788  ->  852.73 k
-[测速] jsonformat.scanflove.com:7788  ->  765.71 k
-[测速] www.wpfhome.cn:5555  ->  1.72 M
-[测速] tz.scanflove.com:7788  ->  771.77 k
-[测速] www.745612.xyz:7788  ->  843.18 k
-[测速] www.home.scanflove.com:7788  ->  723.25 k
-[测速] www.msen.site:8000  ->  411.25 k
-[测速] www.www.jira.scanflove.com:7788  ->  921.69 k
+[测速] 106.80.125.53:7788  ->  511.82 k
+[测速] 106.80.125.178:7788  ->  609.61 k
+[测速] 106.80.125.58:7788  ->  371.88 k
+[测速] 14.109.225.8:4022  ->  410.63 k
+[测速] dyzy.pub:8003  ->  364.57 k
+[测速] emby.scanflove.com:7788  ->  464.97 k
+[测速] home.scanflove.com:7788  ->  362.62 k
+[测速] tz.scanflove.com:7788  ->  256.15 k
+[测速] jsonformat.scanflove.com:7788  ->  400.72 k
+[测速] hook.msen.site:8000  ->  410.70 k
+[测速] j3455nas.scanflove.com:7788  ->  354.78 k
+[测速] www.745612.xyz:7788  ->  382.09 k
+[测速] www.home.scanflove.com:7788  ->  730.79 k
+[测速] www.msen.site:8000  ->  409.52 k
+[测速] www.wpfhome.cn:5555  ->  1.76 M
+[测速] www.www.jira.scanflove.com:7788  ->  481.19 k
 测速完成，共 16 条结果。
 测速结果排序
 ----- 测速排行（前10）-----
-www.wpfhome.cn:5555    1.72 M
-www.www.jira.scanflove.com:7788 921.69 k
-home.scanflove.com:7788 852.73 k
-www.745612.xyz:7788    843.18 k
-j3455nas.scanflove.com:7788 813.81 k
-tz.scanflove.com:7788  771.77 k
-jsonformat.scanflove.com:7788 765.71 k
-www.home.scanflove.com:7788 723.25 k
-14.109.225.8:4022      415.33 k
-www.msen.site:8000     411.25 k
+www.wpfhome.cn:5555    1.76 M
+www.home.scanflove.com:7788 730.79 k
+106.80.125.178:7788    609.61 k
+106.80.125.53:7788     511.82 k
+www.www.jira.scanflove.com:7788 481.19 k
+emby.scanflove.com:7788 464.97 k
+hook.msen.site:8000    410.70 k
+14.109.225.8:4022      410.63 k
+www.msen.site:8000     409.52 k
+jsonformat.scanflove.com:7788 400.72 k
 ---------------------------
 重庆电信 测试完成，生成可用文件：'txt/重庆电信.txt'

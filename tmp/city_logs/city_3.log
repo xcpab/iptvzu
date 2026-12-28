@@ -1,61 +1,57 @@
 ======== 开始检索 江苏电信 ========
 从 'ip/江苏电信_ip.txt' 读取 IP 并添加到检测列表
 开始连通性检测（并发 50）...
-连接成功 42 个,开始测速（并发 5）······
+连接成功 38 个,开始测速（并发 5）······
 [测速] 49.71.188.6:4022  ->  1.02 M
-[测速] 202.8090pc.cn:58888  ->  825.31 k
-[测速] 980413.xyz:6000  ->  1.01 M
-[测速] 58.212.158.88:4022  ->  1.04 M
-[测速] aes.jwjh.org:4022  ->  1.04 M
-[测速] 222.92.94.26:9889  ->  1.03 M
-[测速] dx.joygala.cn:8118  ->  1.03 M
-[测速] gcc125.myds.me:6888  ->  1.03 M
+[测速] 58.212.158.88:4022  ->  1.03 M
+[测速] 202.8090pc.cn:58888  ->  274.56 k
+[测速] 222.92.94.26:9889  ->  497.95 k
 [测速] ali.wxj520.top:8188  ->  1.03 M
-[测速] h.vanshun.com:8802  ->  1.03 M
-[测速] erp.ck.wiki:4022  ->  1.03 M
-[测速] hjteam.cn:4022  ->  1.04 M
-[测速] home.amucn.net:8800  ->  234.00 k
-[测速] huijie5421.cn:8800  ->  1.03 M
-[测速] j1900.silicaite.top:58888  ->  1.03 M
+[测速] 980413.xyz:6000  ->  20.33 k
+[测速] dx.joygala.cn:8118  ->  920.80 k
+[测速] gcc125.myds.me:6888  ->  1021.86 k
+[测速] erp.ck.wiki:4022  ->  947.44 k
+[测速] home.amucn.net:8800  ->  192.39 k
+[测速] h.vanshun.com:8802  ->  702.69 k
+[测速] huijie5421.cn:8800  ->  1.01 M
 [测速] j1900.silicaite.com:58888  ->  1.03 M
-[测速] kd2.gcc125.top:6888  ->  1.03 M
-[测速] jstxsheng.com:28088  ->  144.28 k
-[测速] kd3.gcc125.top:6888  ->  1.03 M
-[测速] kouki.pro:8888  ->  715.15 k
-[测速] njbobo.mycloudnas.com:4022  ->  1.03 M
-[测速] mail.ck.wiki:4022  ->  1.03 M
-[测速] njbobo.com:4022  ->  1.03 M
+[测速] j1900.silicaite.top:58888  ->  1.03 M
+[测速] jstxsheng.com:28088  ->  769.20 k
+[测速] kd2.gcc125.top:6888  ->  1.02 M
+[测速] kd3.gcc125.top:6888  ->  1.02 M
+[测速] kouki.pro:8888  ->  168.90 k
+[测速] mail.ck.wiki:4022  ->  894.19 k
+[测速] njbobo.com:4022  ->  930.90 k
+[测速] njbobo.mycloudnas.com:4022  ->  956.23 k
 [测速] openwrt.shpyc.top:8108  ->  1.03 M
-[测速] st.dhdasheng.cn:8188  ->  0.00 B
-[测速] speed.hjteam.cn:4022  ->  1.03 M
-[测速] qh.diaglepm.cn:8333  ->  867.15 k
-[测速] tlntbgs.rdswkj.cn:8889  ->  1.03 M
-[测速] tv.shpyc.top:8108  ->  1.03 M
+[测速] qh.diaglepm.cn:8333  ->  1.01 M
+[测速] tlntbgs.rdswkj.cn:8889  ->  968.84 k
 [测速] tlntbgs.synology.me:8889  ->  1.04 M
-[测速] vpn.a5521.top:9889  ->  1.03 M
-[测速] www.lsk0131.cn:65432  ->  1.01 M
-[测速] www.922928.de:5888  ->  1.03 M
-[测速] www.frankgb.cn:4022  ->  1.03 M
-[测速] www.huijie5421.cn:8800  ->  1.03 M
-[测速] www.jstxsheng.com:28088  ->  175.06 k
+[测速] tv.shpyc.top:8108  ->  872.19 k
+[测速] vpn.a5521.top:9889  ->  781.47 k
+[测速] www.922928.de:5888  ->  1.04 M
+[测速] www.frankgb.cn:4022  ->  589.80 k
+[测速] www.huijie5421.cn:8800  ->  1.02 M
+[测速] www.jstxsheng.com:28088  ->  1.01 M
 [测速] www.lsk0131.cn:4022  ->  1.03 M
+[测速] www.lsk0131.cn:65432  ->  1.03 M
+[测速] www.shpyc.top:8108  ->  964.67 k
+[测速] www.yzddy.top:8800  ->  999.07 k
+[测速] yang.guoping.love:4022  ->  455.59 k
 [测速] z.d4p.cn:8000  ->  0.00 B
-[测速] www.shpyc.top:8108  ->  1.03 M
-[测速] yang.guoping.love:4022  ->  985.33 k
-[测速] www.yzddy.top:8800  ->  1.03 M
-[测速] yun.02i.cn:8000  ->  1.03 M
-测速完成，共 42 条结果。
+[测速] yun.02i.cn:8000  ->  976.47 k
+测速完成，共 38 条结果。
 测速结果排序
 ----- 测速排行（前10）-----
-hjteam.cn:4022         1.04 M
 tlntbgs.synology.me:8889 1.04 M
-aes.jwjh.org:4022      1.04 M
-58.212.158.88:4022     1.04 M
-j1900.silicaite.com:58888 1.03 M
-222.92.94.26:9889      1.03 M
-njbobo.com:4022        1.03 M
-dx.joygala.cn:8118     1.03 M
-mail.ck.wiki:4022      1.03 M
+www.922928.de:5888     1.04 M
+www.lsk0131.cn:65432   1.03 M
 j1900.silicaite.top:58888 1.03 M
+openwrt.shpyc.top:8108 1.03 M
+58.212.158.88:4022     1.03 M
+j1900.silicaite.com:58888 1.03 M
+www.lsk0131.cn:4022    1.03 M
+ali.wxj520.top:8188    1.03 M
+kd3.gcc125.top:6888    1.02 M
 ---------------------------
 江苏电信 测试完成，生成可用文件：'txt/江苏电信.txt'
