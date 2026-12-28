@@ -11,3 +11,5 @@ emby.xlangnan.cn:10316
 emby.xlangnan.cn:8189
 prozyt.top:4022
 www.fuyunxing.cn:12521
+111.227.173.10:4022
+111.227.202.189:4022
