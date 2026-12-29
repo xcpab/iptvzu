@@ -19,7 +19,6 @@ flacape.asuscomm.com:15982
 greatty.com:59999
 home.szjim.top:4000
 hongzhijiaoyu.net:8188
-hyde-ipv6.dynv6.net:8100
 hydeqnapnas.mycloudnas.com:8100
 iptv.xxika.net:8188
 ipv4.hd0753.com:14022
