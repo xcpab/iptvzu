@@ -9,6 +9,7 @@
 bit.nlmxy.cn:4000
 chunjian.3322.org:4000
 cnlvan.3322.org:8888
+dnfking.softether.net:8022
 dootask.nlmxy.cn:4000
 family-ph.vividnian.com:8188
 hzmaidu.com:8090
