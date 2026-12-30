@@ -10,7 +10,6 @@
 183.7.19.225:4000
 408.135560.xyz:58888
 4v362i8924.zicp.fun:4788
-59.35.185.47:8188
 61.145.188.90:50055
 bg7kxr.2288.org:4022
 btjcicoder.19810416.xyz:55555
@@ -19,6 +18,7 @@ flacape.asuscomm.com:15982
 greatty.com:59999
 home.szjim.top:4000
 hongzhijiaoyu.net:8188
+hyde-ipv6.dynv6.net:8100
 hydeqnapnas.mycloudnas.com:8100
 ipv4.hd0753.com:14022
 lbyjlt.vv5678.cn:8880
@@ -33,12 +33,14 @@ sfyqvxiaoya.19810416.xyz:55555
 t1.huase.ltd:8888
 taxz.com.cn:8304
 taxz.i234.me:8304
+tjzx.synology.me:8888
 tyio.cc:8188
 vpn.jk960.cn:8686
 wap.4pu.com:9988
 www.19810416.xyz:55555
 www.hetvhk.top:41545
 www.joybee848.cn:40122
+www.yahao.host:4022
 xhyx.gz.cn:1698
 yanshifen.top:8889
 ymz.stkeyu.top:8303

@@ -1,34 +1,33 @@
 ======== 开始检索 重庆电信 ========
 从 'ip/重庆电信_ip.txt' 读取 IP 并添加到检测列表
 开始连通性检测（并发 50）...
-连接成功 15 个,开始测速（并发 5）······
-[测速] 106.80.125.58:7788  ->  0.00 B
-[测速] 106.80.125.178:7788  ->  0.00 B
+连接成功 14 个,开始测速（并发 5）······
 [测速] 106.80.125.53:7788  ->  0.00 B
+[测速] 106.80.125.178:7788  ->  0.00 B
 [测速] emby.scanflove.com:7788  ->  0.00 B
-[测速] home.scanflove.com:7788  ->  0.00 B
-[测速] jsonformat.scanflove.com:7788  ->  0.00 B
-[测速] j3455nas.scanflove.com:7788  ->  0.00 B
-[测速] tz.scanflove.com:7788  ->  0.00 B
-[测速] www.745612.xyz:7788  ->  0.00 B
-[测速] www.home.scanflove.com:7788  ->  0.00 B
-[测速] www.www.jira.scanflove.com:7788  ->  0.00 B
-[测速] dyzy.pub:8003  ->  410.22 k
-[测速] hook.msen.site:8000  ->  264.34 k
-[测速] www.msen.site:8000  ->  191.93 k
-[测速] www.wpfhome.cn:5555  ->  1.56 M
-测速完成，共 15 条结果。
+[测速] dyzy.pub:8003  ->  376.01 k
+[测速] home.scanflove.com:7788  ->  264.84 k
+[测速] j3455nas.scanflove.com:7788  ->  233.28 k
+[测速] hook.msen.site:8000  ->  402.92 k
+[测速] jsonformat.scanflove.com:7788  ->  313.27 k
+[测速] tz.scanflove.com:7788  ->  291.03 k
+[测速] www.745612.xyz:7788  ->  253.41 k
+[测速] www.home.scanflove.com:7788  ->  325.45 k
+[测速] www.msen.site:8000  ->  408.74 k
+[测速] www.wpfhome.cn:5555  ->  1.80 M
+[测速] www.www.jira.scanflove.com:7788  ->  162.72 k
+测速完成，共 14 条结果。
 测速结果排序
 ----- 测速排行（前10）-----
-www.wpfhome.cn:5555    1.56 M
-dyzy.pub:8003          410.22 k
-hook.msen.site:8000    264.34 k
-www.msen.site:8000     191.93 k
-106.80.125.178:7788    0.00 B
-106.80.125.53:7788     0.00 B
-106.80.125.58:7788     0.00 B
-emby.scanflove.com:7788 0.00 B
-home.scanflove.com:7788 0.00 B
-j3455nas.scanflove.com:7788 0.00 B
+www.wpfhome.cn:5555    1.80 M
+www.msen.site:8000     408.74 k
+hook.msen.site:8000    402.92 k
+dyzy.pub:8003          376.01 k
+www.home.scanflove.com:7788 325.45 k
+jsonformat.scanflove.com:7788 313.27 k
+tz.scanflove.com:7788  291.03 k
+home.scanflove.com:7788 264.84 k
+www.745612.xyz:7788    253.41 k
+j3455nas.scanflove.com:7788 233.28 k
 ---------------------------
 重庆电信 测试完成，生成可用文件：'txt/重庆电信.txt'

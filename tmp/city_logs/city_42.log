@@ -3,35 +3,35 @@
 开始连通性检测（并发 50）...
 连接成功 18 个,开始测速（并发 5）······
 [测速] 116.233.67.80:8899  ->  0.00 B
-[测速] 1266.kshome1266.top:8701  ->  162.58 k
-[测速] aima.520006.xyz:10855  ->  335.70 k
-[测速] 800128.xyz:62888  ->  342.97 k
-[测速] 58.38.99.29:4002  ->  132.34 k
-[测速] 204315.xyz:20204  ->  342.66 k
-[测速] autodiscover.wuyc.top:20009  ->  340.56 k
-[测速] cloud.sunrisecom.cn:8888  ->  22.92 k
-[测速] cloud.sunrisecom.wang:8888  ->  22.55 k
-[测速] demo.medrun.cn:4022  ->  318.97 k
-[测速] home.wscxy.fun:30100  ->  336.81 k
-[测速] liuwenxiaokevin.top:14044  ->  341.31 k
-[测速] qts.wuyc.top:20009  ->  342.81 k
-[测速] rongrong.me:14022  ->  264.04 k
-[测速] www.800128.xyz:62888  ->  343.10 k
-[测速] wsc2007123.myds.me:30100  ->  342.33 k
-[测速] www.rogerxlj.top:9998  ->  135.28 k
-[测速] www.rongrong.me:14022  ->  272.17 k
+[测速] 58.38.99.29:4002  ->  117.96 k
+[测速] 800128.xyz:62888  ->  342.76 k
+[测速] 1266.kshome1266.top:8701  ->  294.21 k
+[测速] 204315.xyz:20204  ->  342.60 k
+[测速] aima.520006.xyz:10855  ->  320.63 k
+[测速] autodiscover.wuyc.top:20009  ->  336.03 k
+[测速] cloud.sunrisecom.cn:8888  ->  293.60 k
+[测速] cloud.sunrisecom.wang:8888  ->  303.50 k
+[测速] demo.medrun.cn:4022  ->  331.05 k
+[测速] liuwenxiaokevin.top:14044  ->  334.62 k
+[测速] home.wscxy.fun:30100  ->  241.76 k
+[测速] qts.wuyc.top:20009  ->  341.66 k
+[测速] www.800128.xyz:62888  ->  340.66 k
+[测速] rongrong.me:14022  ->  252.19 k
+[测速] wsc2007123.myds.me:30100  ->  341.17 k
+[测速] www.rogerxlj.top:9998  ->  292.79 k
+[测速] www.rongrong.me:14022  ->  336.53 k
 测速完成，共 18 条结果。
 测速结果排序
 ----- 测速排行（前10）-----
-www.800128.xyz:62888   343.10 k
-800128.xyz:62888       342.97 k
-qts.wuyc.top:20009     342.81 k
-204315.xyz:20204       342.66 k
-wsc2007123.myds.me:30100 342.33 k
-liuwenxiaokevin.top:14044 341.31 k
-autodiscover.wuyc.top:20009 340.56 k
-home.wscxy.fun:30100   336.81 k
-aima.520006.xyz:10855  335.70 k
-demo.medrun.cn:4022    318.97 k
+800128.xyz:62888       342.76 k
+204315.xyz:20204       342.60 k
+qts.wuyc.top:20009     341.66 k
+wsc2007123.myds.me:30100 341.17 k
+www.800128.xyz:62888   340.66 k
+www.rongrong.me:14022  336.53 k
+autodiscover.wuyc.top:20009 336.03 k
+liuwenxiaokevin.top:14044 334.62 k
+demo.medrun.cn:4022    331.05 k
+aima.520006.xyz:10855  320.63 k
 ---------------------------
 上海电信 测试完成，生成可用文件：'txt/上海电信.txt'
