@@ -200,6 +200,7 @@ CHC家庭影院,http://ipipip/rtp/238.1.79.22:4288
 马鞍山科教生活,http://ipipip/rtp/238.1.78.77:6488
 黄山新闻综合,http://ipipip/rtp/238.1.78.130:6912
 黄山文旅,http://ipipip/rtp/238.1.78.131:6920
+舒城综合,http://ipipip/rtp/238.1.78.25:6128
 东方财经,http://ipipip/rtp/238.1.78.73:6456
 乐游,http://ipipip/rtp/238.1.78.151:7080
 动漫秀场,http://ipipip/rtp/238.1.78.154:7104
