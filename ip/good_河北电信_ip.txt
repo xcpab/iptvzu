@@ -4,6 +4,7 @@
 111.227.202.12:4022
 27.184.216.37:12521
 27.188.107.131:9009
+btv.familyds.com:14258
 dsm.xlangnan.cn:10316
 dsm.xlangnan.cn:8189
 dsm4.xlangnan.cn:8189
