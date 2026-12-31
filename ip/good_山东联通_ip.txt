@@ -4,3 +4,4 @@
 39.77.161.195:4000
 annaxi.lw-home.com:22222
 shangkeyou.9966.org:4001
+shangkeyou.9966.org:4002

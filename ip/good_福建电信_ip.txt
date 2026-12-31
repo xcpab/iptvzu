@@ -1,7 +1,9 @@
+121.207.55.142:8000
 cn04.qianmoip.win:5000
 e1.woc.iiiya.cn:18888
 e3.woc.iiiya.cn:18888
 nas01.misaka.show:5000
 remote.jackye.site:8000
+route.misaka.show:5000
 woc.iiiya.cn:18888
 www.ct123.online:8188
