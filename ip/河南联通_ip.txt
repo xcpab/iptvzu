@@ -14,3 +14,4 @@ www.flyju.top:8899
 www.siyao.xin:4000
 xx.xinxiang.bbroot.com:24000
 you1104.3322.org:8188
+vpn.aqkx.com:10000
