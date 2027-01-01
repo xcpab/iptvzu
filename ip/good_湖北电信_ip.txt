@@ -6,7 +6,6 @@ buzzfeed.kqysw.com:4000
 cqknas.myqnapcloud.com:8808
 email.kqysw.com:4000
 hzzzz530.com:4022
-ikuai.hanxiaowang.win:3344
 mail.kqysw.com:4000
 mx10.kqysw.com:4000
 note.kqysw.com:4000

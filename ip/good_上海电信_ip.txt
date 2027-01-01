@@ -8,7 +8,6 @@ cloud.sunrisecom.cn:8888
 cloud.sunrisecom.wang:8888
 demo.medrun.cn:4022
 home.wscxy.fun:30100
-liuwenxiaokevin.top:14044
 qts.wuyc.top:20009
 rongrong.me:14022
 wsc2007123.myds.me:30100

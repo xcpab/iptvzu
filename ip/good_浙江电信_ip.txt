@@ -2,7 +2,6 @@
 125.125.135.102:8881
 125.125.135.102:8888
 125.125.135.94:8881
-125.125.135.94:8888
 125.125.141.15:8881
 125.125.141.15:8888
 218.71.7.253:8888
@@ -17,7 +16,6 @@ iptvv.awifi.vip:65111
 jellyfin.eversouthhangzhou.com.cn:8188
 lan4.cnlvan.me:8888
 monitor.57565280.xyz:8188
-nas.liangcl.top:8686
 portainer.eversouthhangzhou.com.cn:8188
 renhaifeng.synology.me:4022
 slq888.cn:9999
@@ -28,7 +26,6 @@ tony.f3322.net:4023
 www.eversouthhangzhou.org.cn:8188
 www.kod.nlmxy.cn:4000
 www.li0580.top:4022
-www.liangcl.top:8686
 www.nlmxy.cn:4000
 www.nlmxy.top:4000
 www.pineapple33.cn:5768

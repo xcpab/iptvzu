@@ -2,28 +2,28 @@
 从 'ip/重庆电信_ip.txt' 读取 IP 并添加到检测列表
 开始连通性检测（并发 50）...
 连接成功 15 个,开始测速（并发 5）······
+[测速] 106.80.125.53:7788  ->  0.00 B
 [测速] 106.80.125.57:7788  ->  0.00 B
 [测速] 106.80.125.58:7788  ->  0.00 B
-[测速] 106.80.125.53:7788  ->  0.00 B
-[测速] emby.scanflove.com:7788  ->  0.00 B
 [测速] home.scanflove.com:7788  ->  0.00 B
+[测速] emby.scanflove.com:7788  ->  0.00 B
 [测速] j3455nas.scanflove.com:7788  ->  0.00 B
 [测速] jsonformat.scanflove.com:7788  ->  0.00 B
 [测速] tz.scanflove.com:7788  ->  0.00 B
 [测速] www.745612.xyz:7788  ->  0.00 B
 [测速] www.home.scanflove.com:7788  ->  0.00 B
 [测速] www.www.jira.scanflove.com:7788  ->  0.00 B
-[测速] dyzy.pub:8003  ->  414.03 k
-[测速] hook.msen.site:8000  ->  248.14 k
-[测速] www.wpfhome.cn:5555  ->  1.79 M
-[测速] www.msen.site:8000  ->  279.19 k
+[测速] dyzy.pub:8003  ->  374.64 k
+[测速] hook.msen.site:8000  ->  273.41 k
+[测速] www.msen.site:8000  ->  183.66 k
+[测速] www.wpfhome.cn:5555  ->  1.65 M
 测速完成，共 15 条结果。
 测速结果排序
 ----- 测速排行（前10）-----
-www.wpfhome.cn:5555    1.79 M
-dyzy.pub:8003          414.03 k
-www.msen.site:8000     279.19 k
-hook.msen.site:8000    248.14 k
+www.wpfhome.cn:5555    1.65 M
+dyzy.pub:8003          374.64 k
+hook.msen.site:8000    273.41 k
+www.msen.site:8000     183.66 k
 106.80.125.53:7788     0.00 B
 106.80.125.57:7788     0.00 B
 106.80.125.58:7788     0.00 B
