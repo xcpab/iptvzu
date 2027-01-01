@@ -17,8 +17,8 @@ joyznm.i234.me:20000
 naslmd2.mycloudnas.com:4022
 naslmd2.myqnapcloud.com:4022
 openwrt2.jianxiao.net:2321
+oray.com.ogrehq.com:20146
 rt.096096.xyz:61612
-so.al.coaens.com:4000
 sphinger.f3322.net:11012
 superpostmail.3322.org:1193
 thomastian.duckdns.org:8012
@@ -32,5 +32,6 @@ www.jianxiao.net:2321
 www.jianxiao.net:2322
 www.lichuncat.cn:4022
 www.ljun.cc:4022
+www.ogrehq.com:20146
 www.photoby.us:28012
 xiaomayi.ddns.net:5588
