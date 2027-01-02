@@ -1,61 +1,60 @@
 ======== 开始检索 浙江电信 ========
 从 'ip/浙江电信_ip.txt' 读取 IP 并添加到检测列表
 开始连通性检测（并发 50）...
-连接成功 42 个,开始测速（并发 5）······
+连接成功 41 个,开始测速（并发 5）······
 [测速] 125.108.183.203:4022  ->  0.00 B
-[测速] 125.125.135.102:8888  ->  1.05 M
-[测速] 125.125.135.102:8881  ->  1.04 M
-[测速] 125.125.141.15:8888  ->  340.72 k
-[测速] 125.125.141.15:8881  ->  370.98 k
-[测速] 125.125.135.94:8881  ->  988.71 k
-[测速] 218.71.7.253:8888  ->  1.05 M
-[测速] bit.nlmxy.cn:4000  ->  98.71 k
-[测速] chunjian.3322.org:4000  ->  748.39 k
-[测速] cnlvan.3322.org:8888  ->  1.05 M
-[测速] dnfking.softether.net:8022  ->  1.02 M
-[测速] dootask.nlmxy.cn:4000  ->  106.79 k
-[测速] family-ph.vividnian.com:8188  ->  1018.59 k
-[测速] jellyfin.eversouthhangzhou.com.cn:8188  ->  260.08 k
-[测速] hzmaidu.com:8090  ->  1.02 M
-[测速] iptvv.awifi.vip:65111  ->  1.05 M
-[测速] lan4.cnlvan.me:8888  ->  1.05 M
-[测速] monitor.57565280.xyz:8188  ->  1.04 M
-[测速] portainer.eversouthhangzhou.com.cn:8188  ->  196.39 k
-[测速] renhaifeng.synology.me:4022  ->  1.04 M
-[测速] slq888.cn:9999  ->  1.05 M
-[测速] sss918.synology.me:8000  ->  1019.15 k
-[测速] t.zjhuct.icu:8888  ->  691.44 k
-[测速] t.zjhuct.icu:8889  ->  412.24 k
-[测速] tony.f3322.net:4023  ->  1.04 M
-[测速] www.li0580.top:4022  ->  1.05 M
-[测速] www.eversouthhangzhou.org.cn:8188  ->  449.06 k
-[测速] www.kod.nlmxy.cn:4000  ->  328.21 k
-[测速] www.nlmxy.cn:4000  ->  266.64 k
-[测速] www.nlmxy.top:4000  ->  223.03 k
-[测速] www.pineapple33.cn:5768  ->  1.05 M
-[测速] yun.cnlvan.cn:18888  ->  1.03 M
-[测速] www.slq888.cn:9999  ->  1.03 M
-[测速] xnnas.com:4023  ->  1.05 M
-[测速] www.www.www.www.www.www.www.www.kod.nlmxy.cn:4000  ->  813.83 k
-[测速] yun.cnlvan.cn:8888  ->  1.04 M
-[测速] yun.cnlvan.me:8888  ->  1.03 M
-[测速] zjhuct.icu:8889  ->  1.37 M
-[测速] z2m.eversouthhangzhou.com.cn:8188  ->  845.16 k
-[测速] zjhuct.synology.me:8881  ->  683.73 k
-[测速] zjhuct.synology.me:8888  ->  563.49 k
-[测速] zjhuct.synology.me:8889  ->  686.13 k
-测速完成，共 42 条结果。
+[测速] bit.nlmxy.cn:4000  ->  0.00 B
+[测速] 125.125.135.94:8888  ->  888.48 k
+[测速] 125.125.135.102:8881  ->  936.42 k
+[测速] 125.125.135.102:8888  ->  944.88 k
+[测速] 218.71.7.253:8888  ->  969.56 k
+[测速] 125.125.135.94:8881  ->  898.60 k
+[测速] dootask.nlmxy.cn:4000  ->  0.00 B
+[测速] chunjian.3322.org:4000  ->  534.96 k
+[测速] cnlvan.3322.org:8888  ->  988.18 k
+[测速] dnfking.softether.net:8022  ->  727.70 k
+[测速] family-ph.vividnian.com:8188  ->  957.12 k
+[测速] hzmaidu.com:8090  ->  1.03 M
+[测速] iptvv.awifi.vip:65111  ->  1.01 M
+[测速] jellyfin.eversouthhangzhou.com.cn:8188  ->  758.56 k
+[测速] monitor.57565280.xyz:8188  ->  919.08 k
+[测速] lan4.cnlvan.me:8888  ->  1000.09 k
+[测速] portainer.eversouthhangzhou.com.cn:8188  ->  724.11 k
+[测速] renhaifeng.synology.me:4022  ->  936.19 k
+[测速] slq888.cn:9999  ->  1.02 M
+[测速] sss918.synology.me:8000  ->  969.93 k
+[测速] www.kod.nlmxy.cn:4000  ->  0.00 B
+[测速] www.nlmxy.cn:4000  ->  0.00 B
+[测速] www.nlmxy.top:4000  ->  0.00 B
+[测速] t.zjhuct.icu:8889  ->  1.04 M
+[测速] t.zjhuct.icu:8888  ->  1022.37 k
+[测速] tony.f3322.net:4023  ->  894.39 k
+[测速] www.eversouthhangzhou.org.cn:8188  ->  925.24 k
+[测速] www.www.www.www.www.www.www.www.kod.nlmxy.cn:4000  ->  0.00 B
+[测速] www.li0580.top:4022  ->  1.03 M
+[测速] www.pineapple33.cn:5768  ->  1.03 M
+[测速] www.slq888.cn:9999  ->  1.02 M
+[测速] xnnas.com:4023  ->  967.15 k
+[测速] yun.cnlvan.cn:18888  ->  938.10 k
+[测速] yun.cnlvan.cn:8888  ->  977.29 k
+[测速] yun.cnlvan.me:8888  ->  983.70 k
+[测速] z2m.eversouthhangzhou.com.cn:8188  ->  1023.16 k
+[测速] zjhuct.synology.me:8881  ->  974.57 k
+[测速] zjhuct.icu:8889  ->  977.44 k
+[测速] zjhuct.synology.me:8888  ->  1.09 M
+[测速] zjhuct.synology.me:8889  ->  1.01 M
+测速完成，共 41 条结果。
 测速结果排序
 ----- 测速排行（前10）-----
-zjhuct.icu:8889        1.37 M
-slq888.cn:9999         1.05 M
-www.li0580.top:4022    1.05 M
-xnnas.com:4023         1.05 M
-lan4.cnlvan.me:8888    1.05 M
-218.71.7.253:8888      1.05 M
-125.125.135.102:8888   1.05 M
-cnlvan.3322.org:8888   1.05 M
-iptvv.awifi.vip:65111  1.05 M
-www.pineapple33.cn:5768 1.05 M
+zjhuct.synology.me:8888 1.09 M
+t.zjhuct.icu:8889      1.04 M
+www.li0580.top:4022    1.03 M
+hzmaidu.com:8090       1.03 M
+www.pineapple33.cn:5768 1.03 M
+slq888.cn:9999         1.02 M
+www.slq888.cn:9999     1.02 M
+iptvv.awifi.vip:65111  1.01 M
+zjhuct.synology.me:8889 1.01 M
+z2m.eversouthhangzhou.com.cn:8188 1023.16 k
 ---------------------------
 浙江电信 测试完成，生成可用文件：'txt/浙江电信.txt'

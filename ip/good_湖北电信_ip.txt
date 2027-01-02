@@ -1,3 +1,4 @@
+1.83.123.234:8888
 221.232.103.20:4022
 222.90.103.70:51002
 61.184.232.124:8888
@@ -6,6 +7,7 @@ buzzfeed.kqysw.com:4000
 cqknas.myqnapcloud.com:8808
 email.kqysw.com:4000
 hzzzz530.com:4022
+ikuai.hanxiaowang.win:3344
 mail.kqysw.com:4000
 mx10.kqysw.com:4000
 note.kqysw.com:4000
