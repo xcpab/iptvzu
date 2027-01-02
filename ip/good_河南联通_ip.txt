@@ -10,6 +10,7 @@ aylzsu.cn:9999
 ik6.iptv8.net:8888
 lysj.aylzline.top:8899
 vpn.aqkx.com:10000
+weige6566.asuscomm.com:4000
 www.flyju.top:8899
 www.siyao.xin:4000
 xx.xinxiang.bbroot.com:24000

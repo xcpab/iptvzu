@@ -2,34 +2,34 @@
 从 'ip/上海电信_ip.txt' 读取 IP 并添加到检测列表
 开始连通性检测（并发 50）...
 连接成功 16 个,开始测速（并发 5）······
+[测速] 800128.xyz:62888  ->  0.00 B
+[测速] 204315.xyz:20204  ->  0.00 B
+[测速] cloud.sunrisecom.wang:8888  ->  0.00 B
+[测速] cloud.sunrisecom.cn:8888  ->  0.00 B
 [测速] 116.233.67.80:8899  ->  0.00 B
-[测速] 1266.kshome1266.top:8701  ->  13.64 k
-[测速] 204315.xyz:20204  ->  342.13 k
-[测速] 800128.xyz:62888  ->  342.37 k
+[测速] home.wscxy.fun:30100  ->  0.00 B
+[测速] rongrong.me:14022  ->  234.49 k
+[测速] wsc2007123.myds.me:30100  ->  0.00 B
+[测速] www.800128.xyz:62888  ->  0.00 B
+[测速] www.rogerxlj.top:9998  ->  180.87 k
+[测速] www.rongrong.me:14022  ->  236.42 k
+[测速] 1266.kshome1266.top:8701  ->  296.55 k
 [测速] aima.520006.xyz:10855  ->  335.70 k
-[测速] autodiscover.wuyc.top:20009  ->  341.14 k
-[测速] rongrong.me:14022  ->  0.00 B
-[测速] cloud.sunrisecom.cn:8888  ->  17.30 k
-[测速] cloud.sunrisecom.wang:8888  ->  14.62 k
-[测速] demo.medrun.cn:4022  ->  281.48 k
-[测速] home.wscxy.fun:30100  ->  205.83 k
-[测速] qts.wuyc.top:20009  ->  340.99 k
-[测速] wsc2007123.myds.me:30100  ->  247.94 k
-[测速] www.rongrong.me:14022  ->  0.00 B
-[测速] www.rogerxlj.top:9998  ->  0.00 B
-[测速] www.800128.xyz:62888  ->  341.37 k
+[测速] autodiscover.wuyc.top:20009  ->  304.50 k
+[测速] demo.medrun.cn:4022  ->  286.40 k
+[测速] qts.wuyc.top:20009  ->  271.55 k
 测速完成，共 16 条结果。
 测速结果排序
 ----- 测速排行（前10）-----
-800128.xyz:62888       342.37 k
-204315.xyz:20204       342.13 k
-www.800128.xyz:62888   341.37 k
-autodiscover.wuyc.top:20009 341.14 k
-qts.wuyc.top:20009     340.99 k
 aima.520006.xyz:10855  335.70 k
-demo.medrun.cn:4022    281.48 k
-wsc2007123.myds.me:30100 247.94 k
-home.wscxy.fun:30100   205.83 k
-cloud.sunrisecom.cn:8888 17.30 k
+autodiscover.wuyc.top:20009 304.50 k
+1266.kshome1266.top:8701 296.55 k
+demo.medrun.cn:4022    286.40 k
+qts.wuyc.top:20009     271.55 k
+www.rongrong.me:14022  236.42 k
+rongrong.me:14022      234.49 k
+www.rogerxlj.top:9998  180.87 k
+116.233.67.80:8899     0.00 B
+204315.xyz:20204       0.00 B
 ---------------------------
 上海电信 测试完成，生成可用文件：'txt/上海电信.txt'
